@@ -1,2 +1,4 @@
-# shell scripts keep LF in any clone (WSL's bash reads a CR as part of a word)
-*.sh text eol=lf
+# every text file keeps LF in any clone, so that a build of any clone makes the same jar (and WSL's bash reads the scripts)
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
