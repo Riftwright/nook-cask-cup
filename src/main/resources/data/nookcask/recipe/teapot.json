@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "minecraft:white_terracotta",
+    "N": "#c:nuggets/gold"
+  },
+  "pattern": [
+    " N ",
+    "TTT",
+    " T "
+  ],
+  "result": {
+    "id": "nookcask:teapot",
+    "count": 1
+  }
+}

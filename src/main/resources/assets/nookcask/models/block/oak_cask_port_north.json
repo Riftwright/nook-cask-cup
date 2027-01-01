@@ -1,0 +1,127 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "oak_cask": "nookcask:block/machine/oak_cask",
+  "particle": "nookcask:block/kit/bronze"
+ },
+ "elements": [
+  {
+   "from": [
+    4.03,
+    4.03,
+    0
+   ],
+   "to": [
+    11.97,
+    11.97,
+    1.03
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.0,
+      2.0075,
+      3.2575,
+      3.9925
+     ],
+     "texture": "#oak_cask"
+    },
+    "east": {
+     "uv": [
+      3.7425,
+      2.0075,
+      4.0,
+      3.9925
+     ],
+     "texture": "#oak_cask"
+    },
+    "down": {
+     "uv": [
+      9.5075,
+      10.2425,
+      11.4925,
+      10.5
+     ],
+     "texture": "#oak_cask"
+    },
+    "up": {
+     "uv": [
+      11.5075,
+      10.0,
+      13.4925,
+      10.2575
+     ],
+     "texture": "#oak_cask"
+    },
+    "south": {
+     "uv": [
+      8.0075,
+      0.0075,
+      9.9925,
+      1.9925
+     ],
+     "texture": "#oak_cask"
+    }
+   }
+  },
+  {
+   "from": [
+    5.03,
+    5.03,
+    1.03
+   ],
+   "to": [
+    10.97,
+    10.97,
+    1.53
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      15.0075,
+      5.5075,
+      15.1325,
+      6.9925
+     ],
+     "texture": "#oak_cask"
+    },
+    "east": {
+     "uv": [
+      15.6175,
+      5.5075,
+      15.7425,
+      6.9925
+     ],
+     "texture": "#oak_cask"
+    },
+    "down": {
+     "uv": [
+      14.5075,
+      14.1175,
+      15.9925,
+      14.2425
+     ],
+     "texture": "#oak_cask"
+    },
+    "up": {
+     "uv": [
+      0.0075,
+      14.5075,
+      1.4925,
+      14.6325
+     ],
+     "texture": "#oak_cask"
+    },
+    "south": {
+     "uv": [
+      2.0075,
+      5.5075,
+      3.4925,
+      6.9925
+     ],
+     "texture": "#oak_cask"
+    }
+   }
+  }
+ ]
+}

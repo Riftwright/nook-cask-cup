@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "samovar": "nookcask:block/machine/samovar",
+  "particle": "nookcask:block/kit/bronze"
+ },
+ "elements": [
+  {
+   "from": [
+    6.53,
+    8.03,
+    0
+   ],
+   "to": [
+    9.47,
+    10.97,
+    2.03
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      5.0,
+      7.0075,
+      5.5075,
+      7.7425
+     ],
+     "texture": "#samovar"
+    },
+    "east": {
+     "uv": [
+      6.2425,
+      7.0075,
+      6.75,
+      7.7425
+     ],
+     "texture": "#samovar"
+    },
+    "down": {
+     "uv": [
+      2.1325,
+      7.2425,
+      2.8675,
+      7.75
+     ],
+     "texture": "#samovar"
+    },
+    "up": {
+     "uv": [
+      3.1325,
+      7.0,
+      3.8675,
+      7.5075
+     ],
+     "texture": "#samovar"
+    },
+    "south": {
+     "uv": [
+      4.1325,
+      7.0075,
+      4.8675,
+      7.7425
+     ],
+     "texture": "#samovar"
+    }
+   }
+  }
+ ]
+}

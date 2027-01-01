@@ -1,0 +1,45 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:crafting_table",
+              "nookworks:sifter",
+              "nookcask:merlot_cutting",
+              "nookcask:cabernet_sauvignon_cutting",
+              "nookcask:chardonnay_cutting",
+              "nookcask:barley_seeds",
+              "nookcask:hop_rhizome",
+              "nookcask:tea_seeds",
+              "nookcask:coffee_seedling",
+              "nookcask:cork_oak_sapling"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "nookcask:red_wine_bottle"
+    },
+    "title": {
+      "translate": "advancements.nookcask.root.title"
+    },
+    "description": {
+      "translate": "advancements.nookcask.root.description"
+    },
+    "background": "minecraft:gui/advancements/backgrounds/husbandry",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "nookcask:block/template_bar_counter_straight_r",
+  "textures": {
+    "planks": "minecraft:block/dark_oak_planks",
+    "top": "minecraft:block/stripped_dark_oak_log",
+    "front": "nookcask:block/bar/dark_oak_front",
+    "brass": "nookworks:block/trading_counter_brass",
+    "particle": "minecraft:block/dark_oak_planks"
+  }
+}

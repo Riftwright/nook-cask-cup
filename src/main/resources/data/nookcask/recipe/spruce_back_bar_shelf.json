@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:back_bar_shelf",
+  "key": {
+    "S": "minecraft:spruce_slab",
+    "P": "minecraft:spruce_planks",
+    "N": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "SSS",
+    "PPP",
+    "SNS"
+  ],
+  "result": {
+    "id": "nookcask:spruce_back_bar_shelf",
+    "count": 2
+  }
+}

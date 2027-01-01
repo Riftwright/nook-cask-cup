@@ -1,0 +1,25 @@
+{
+  "parent": "nookcask:first_drink",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "nookcask:beer_mug"
+    },
+    "title": {
+      "translate": "advancements.nookcask.cheers.title"
+    },
+    "description": {
+      "translate": "advancements.nookcask.cheers.description"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

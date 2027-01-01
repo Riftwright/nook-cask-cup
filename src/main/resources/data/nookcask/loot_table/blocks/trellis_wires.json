@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:trellis_wire"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "nookcask:trellis_wires",
+        "state": {
+          "half": "lower"
+        }
+      }
+    }
+  ],
+  "random_sequence": "nookcask:blocks/trellis_wires"
+}

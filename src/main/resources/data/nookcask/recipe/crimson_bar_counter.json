@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:bar_counter",
+  "key": {
+    "S": "minecraft:crimson_slab",
+    "P": "minecraft:crimson_planks",
+    "N": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "SSS",
+    "PPP",
+    "PNP"
+  ],
+  "result": {
+    "id": "nookcask:crimson_bar_counter",
+    "count": 3
+  }
+}

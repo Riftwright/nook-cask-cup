@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#nookcask:cork_bark"
+  ],
+  "result": {
+    "id": "nookcask:cork",
+    "count": 4
+  }
+}

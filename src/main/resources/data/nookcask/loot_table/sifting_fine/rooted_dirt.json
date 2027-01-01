@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 991
+        },
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:coffee_seedling",
+          "weight": 9
+        }
+      ]
+    }
+  ],
+  "random_sequence": "nookcask:sifting_fine/rooted_dirt"
+}

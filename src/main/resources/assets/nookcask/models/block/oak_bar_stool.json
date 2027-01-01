@@ -1,0 +1,8 @@
+{
+  "parent": "nookcask:block/template_bar_stool",
+  "textures": {
+    "planks": "minecraft:block/oak_planks",
+    "post": "minecraft:block/stripped_oak_log",
+    "particle": "minecraft:block/oak_planks"
+  }
+}

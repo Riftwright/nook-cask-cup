@@ -1,0 +1,56 @@
+{
+  "gives": {
+    "id": "nookcask:barley_seeds"
+  },
+  "given_item_modifier": {
+    "type": "nookworks:pick_one",
+    "choices": [
+      {
+        "item": "nookcask:barley_seeds",
+        "count": 3,
+        "extra_cost": 0
+      },
+      {
+        "item": "nookcask:hop_rhizome",
+        "count": 1,
+        "extra_cost": 2
+      },
+      {
+        "item": "nookcask:cabernet_sauvignon_cutting",
+        "count": 1,
+        "extra_cost": 2
+      },
+      {
+        "item": "nookcask:merlot_cutting",
+        "count": 1,
+        "extra_cost": 2
+      },
+      {
+        "item": "nookcask:chardonnay_cutting",
+        "count": 1,
+        "extra_cost": 2
+      },
+      {
+        "item": "nookcask:tea_seeds",
+        "count": 2,
+        "extra_cost": 2
+      },
+      {
+        "item": "nookcask:coffee_seedling",
+        "count": 1,
+        "extra_cost": 3
+      },
+      {
+        "item": "nookcask:cork_oak_sapling",
+        "count": 1,
+        "extra_cost": 4
+      }
+    ]
+  },
+  "max_uses": 6,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 1,
+    "id": "minecraft:emerald"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "values": [
+    "nookcask:beer_bottle",
+    "nookcask:black_tea_bottle",
+    "nookcask:coffee_bottle",
+    "nookcask:hot_cocoa_bottle",
+    "nookcask:milk_bottle",
+    "nookcask:red_wine_bottle",
+    "nookcask:vodka_bottle",
+    "nookcask:whisky_bottle",
+    "nookcask:white_wine_bottle",
+    "nookcask:bottled_red_wine",
+    "nookcask:bottled_white_wine",
+    "nookcask:bottled_beer",
+    "nookcask:bottled_whisky",
+    "nookcask:bottled_vodka"
+  ]
+}

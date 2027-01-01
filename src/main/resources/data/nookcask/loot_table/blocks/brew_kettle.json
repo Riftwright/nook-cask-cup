@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "nookcask:blocks/brew_kettle",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.0,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:brew_kettle",
+          "modifier": {
+            "type": "minecraft:copy_components",
+            "source": "block_entity",
+            "include": [
+              "nookworks:held_fluids",
+              "nookcask:kept",
+              "minecraft:max_stack_size",
+              "minecraft:custom_name"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

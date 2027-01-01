@@ -1,0 +1,77 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "wax": "nookcask:block/kit/wax",
+  "particle": "nookcask:block/kit/wax"
+ },
+ "elements": [
+  {
+   "from": [
+    5.25,
+    19.25,
+    -0.3
+   ],
+   "to": [
+    5.75,
+    21.25,
+    -0.1
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      15.7,
+      10.75,
+      15.9,
+      12.75
+     ],
+     "texture": "#wax"
+    },
+    "east": {
+     "uv": [
+      0.1,
+      10.75,
+      0.3,
+      12.75
+     ],
+     "texture": "#wax"
+    },
+    "down": {
+     "uv": [
+      5.25,
+      0.1,
+      5.75,
+      0.3
+     ],
+     "texture": "#wax"
+    },
+    "up": {
+     "uv": [
+      5.25,
+      15.7,
+      5.75,
+      15.9
+     ],
+     "texture": "#wax"
+    },
+    "north": {
+     "uv": [
+      10.25,
+      10.75,
+      10.75,
+      12.75
+     ],
+     "texture": "#wax"
+    },
+    "south": {
+     "uv": [
+      5.25,
+      10.75,
+      5.75,
+      12.75
+     ],
+     "texture": "#wax"
+    }
+   }
+  }
+ ]
+}

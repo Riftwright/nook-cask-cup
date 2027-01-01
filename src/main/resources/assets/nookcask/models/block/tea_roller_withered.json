@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "tea_withered": "nookcask:block/tea_withered",
+  "particle": "nookcask:block/tea_withered"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    8.25,
+    3
+   ],
+   "to": [
+    13,
+    9,
+    13
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3,
+      7,
+      13,
+      7.75
+     ],
+     "texture": "#tea_withered"
+    },
+    "east": {
+     "uv": [
+      3,
+      7,
+      13,
+      7.75
+     ],
+     "texture": "#tea_withered"
+    },
+    "up": {
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ],
+     "texture": "#tea_withered"
+    },
+    "north": {
+     "uv": [
+      3,
+      7,
+      13,
+      7.75
+     ],
+     "texture": "#tea_withered"
+    },
+    "south": {
+     "uv": [
+      3,
+      7,
+      13,
+      7.75
+     ],
+     "texture": "#tea_withered"
+    }
+   }
+  }
+ ]
+}

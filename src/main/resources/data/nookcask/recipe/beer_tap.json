@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "nookworks:available",
+      "items": [
+        "nookworks:brass_ingot"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:ingots/brass",
+    "L": "#c:rods/wooden",
+    "P": "minecraft:dark_oak_slab"
+  },
+  "pattern": [
+    "BB ",
+    "B L",
+    "PPP"
+  ],
+  "result": {
+    "id": "nookcask:beer_tap",
+    "count": 1
+  }
+}

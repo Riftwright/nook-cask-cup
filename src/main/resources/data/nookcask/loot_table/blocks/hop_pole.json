@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:hop_pole"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "nookcask:hop_pole",
+        "state": {
+          "half": "lower"
+        }
+      }
+    }
+  ],
+  "random_sequence": "nookcask:blocks/hop_pole"
+}

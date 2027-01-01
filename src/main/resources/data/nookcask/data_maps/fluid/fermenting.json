@@ -1,0 +1,22 @@
+{
+  "values": {
+    "nookcask:red_must": {
+      "result": "nookcask:red_wine",
+      "ticks": 600,
+      "byproduct": "nookcask:fermented_pomace",
+      "every": 1000
+    },
+    "nookcask:grape_juice": {
+      "result": "nookcask:white_wine",
+      "ticks": 600
+    },
+    "nookcask:hopped_wort": {
+      "result": "nookcask:beer",
+      "ticks": 500
+    },
+    "nookcask:wort": {
+      "result": "nookcask:wash",
+      "ticks": 400
+    }
+  }
+}

@@ -1,0 +1,512 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_east": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_east"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_south": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_south"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_west": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_west"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_north": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_north"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_down": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_down"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_north": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_north"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_east": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_east"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_south": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_south"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_west": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_west"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_up": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_up"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_south": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_east",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_west": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_south",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_north": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_west",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_east": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_north",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_down": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_down",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_east": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_north",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_south": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_east",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_west": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_south",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_north": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_west",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_up": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_up",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_west": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_east",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_north": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_south",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_east": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_west",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_south": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_north",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_down": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_down",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_south": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_north",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_west": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_east",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_north": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_south",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_east": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_west",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_up": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_up",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_north": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_east",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_east": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_south",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_south": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_west",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_west": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_north",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_down": "true",
+    "half": "lower"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_lower_port_down",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_west": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_north",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_north": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_east",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_east": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_south",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_south": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_west",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_up": "true",
+    "half": "upper"
+   },
+   "apply": {
+    "model": "nookcask:block/fermentation_tank_upper_port_up",
+    "y": 270
+   }
+  }
+ ]
+}

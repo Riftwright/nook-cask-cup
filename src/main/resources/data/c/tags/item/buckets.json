@@ -1,0 +1,19 @@
+{
+  "values": [
+    "#c:buckets/red_wine",
+    "#c:buckets/white_wine",
+    "#c:buckets/beer",
+    "#c:buckets/whisky",
+    "#c:buckets/vodka",
+    "#c:buckets/black_tea",
+    "#c:buckets/coffee",
+    "#c:buckets/hot_cocoa",
+    "#c:buckets/red_must",
+    "#c:buckets/grape_juice",
+    "#c:buckets/wort",
+    "#c:buckets/hopped_wort",
+    "#c:buckets/wash",
+    "#c:buckets/low_wines",
+    "#c:buckets/new_make"
+  ]
+}

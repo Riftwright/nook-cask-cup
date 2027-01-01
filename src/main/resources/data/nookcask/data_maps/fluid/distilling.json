@@ -1,0 +1,16 @@
+{
+  "values": {
+    "nookcask:wash": {
+      "result": "nookcask:low_wines",
+      "in": 750,
+      "out": 375,
+      "ticks": 300
+    },
+    "nookcask:low_wines": {
+      "result": "nookcask:new_make",
+      "in": 375,
+      "out": 250,
+      "ticks": 300
+    }
+  }
+}

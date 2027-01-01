@@ -1,0 +1,170 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "water": "minecraft:block/water_still",
+    "particle": "minecraft:block/water_still"
+  },
+  "elements": [
+    {
+      "from": [
+        6.5,
+        1,
+        6.5
+      ],
+      "to": [
+        9.5,
+        2.75,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#water",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#water",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#water",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#water",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#water",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#water",
+          "tintindex": 0
+        }
+      },
+      "shade_direction_override": "up"
+    }
+  ],
+  "render_type": "minecraft:translucent",
+  "display": {
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        210,
+        0
+      ],
+      "translation": [
+        0.35,
+        5.0,
+        -1.07
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -30,
+        0
+      ],
+      "translation": [
+        -0.35,
+        5.0,
+        -1.07
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -90,
+        180,
+        0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        -5.36
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0.0,
+        1.57,
+        0.0
+      ],
+      "scale": [
+        0.43,
+        0.43,
+        0.43
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.0,
+        8.15,
+        0.0
+      ],
+      "scale": [
+        1.41,
+        1.41,
+        1.41
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        72,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        2.38,
+        4.25
+      ],
+      "scale": [
+        0.54,
+        0.54,
+        0.54
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        72,
+        -90,
+        0
+      ],
+      "translation": [
+        0,
+        2.38,
+        4.25
+      ],
+      "scale": [
+        0.54,
+        0.54,
+        0.54
+      ]
+    }
+  }
+}

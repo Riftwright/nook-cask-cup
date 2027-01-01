@@ -1,0 +1,477 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "bottles": "nookcask:block/machine/bottles",
+  "label_red_wine": "nookcask:block/kit/label_red_wine",
+  "particle": "nookcask:block/kit/glass_green"
+ },
+ "elements": [
+  {
+   "from": [
+    6.0,
+    0,
+    6.0
+   ],
+   "to": [
+    10.0,
+    7,
+    10.0
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0.0,
+      0.0,
+      2.0,
+      3.5
+     ],
+     "texture": "#bottles"
+    },
+    "east": {
+     "uv": [
+      0.0,
+      0.0,
+      2.0,
+      3.5
+     ],
+     "texture": "#bottles"
+    },
+    "down": {
+     "uv": [
+      12.0,
+      4.0,
+      14.0,
+      6.0
+     ],
+     "texture": "#bottles"
+    },
+    "up": {
+     "uv": [
+      14.0,
+      4.0,
+      16.0,
+      6.0
+     ],
+     "texture": "#bottles"
+    },
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      2.0,
+      3.5
+     ],
+     "texture": "#bottles"
+    },
+    "south": {
+     "uv": [
+      0.0,
+      0.0,
+      2.0,
+      3.5
+     ],
+     "texture": "#bottles"
+    }
+   }
+  },
+  {
+   "from": [
+    6.5,
+    7,
+    6.5
+   ],
+   "to": [
+    9.5,
+    8,
+    9.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      14.25,
+      12.0,
+      15.75,
+      12.5
+     ],
+     "texture": "#bottles"
+    },
+    "east": {
+     "uv": [
+      14.25,
+      12.0,
+      15.75,
+      12.5
+     ],
+     "texture": "#bottles"
+    },
+    "up": {
+     "uv": [
+      0.25,
+      6.25,
+      1.75,
+      7.75
+     ],
+     "texture": "#bottles"
+    },
+    "north": {
+     "uv": [
+      14.25,
+      12.0,
+      15.75,
+      12.5
+     ],
+     "texture": "#bottles"
+    },
+    "south": {
+     "uv": [
+      14.25,
+      12.0,
+      15.75,
+      12.5
+     ],
+     "texture": "#bottles"
+    }
+   }
+  },
+  {
+   "from": [
+    7.25,
+    8,
+    7.25
+   ],
+   "to": [
+    8.75,
+    9.75,
+    8.75
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      14.125,
+      10.125,
+      14.875,
+      11.0
+     ],
+     "texture": "#bottles"
+    },
+    "east": {
+     "uv": [
+      14.125,
+      10.125,
+      14.875,
+      11.0
+     ],
+     "texture": "#bottles"
+    },
+    "north": {
+     "uv": [
+      14.125,
+      10.125,
+      14.875,
+      11.0
+     ],
+     "texture": "#bottles"
+    },
+    "south": {
+     "uv": [
+      14.125,
+      10.125,
+      14.875,
+      11.0
+     ],
+     "texture": "#bottles"
+    }
+   }
+  },
+  {
+   "from": [
+    7.0,
+    9.75,
+    7.0
+   ],
+   "to": [
+    9.0,
+    11.0,
+    9.0
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      15.0,
+      10.0,
+      16.0,
+      10.625
+     ],
+     "texture": "#bottles"
+    },
+    "east": {
+     "uv": [
+      15.0,
+      10.0,
+      16.0,
+      10.625
+     ],
+     "texture": "#bottles"
+    },
+    "down": {
+     "uv": [
+      0.0,
+      12.0,
+      1.0,
+      13.0
+     ],
+     "texture": "#bottles"
+    },
+    "up": {
+     "uv": [
+      1.0,
+      12.0,
+      2.0,
+      13.0
+     ],
+     "texture": "#bottles"
+    },
+    "north": {
+     "uv": [
+      15.0,
+      10.0,
+      16.0,
+      10.625
+     ],
+     "texture": "#bottles"
+    },
+    "south": {
+     "uv": [
+      15.0,
+      10.0,
+      16.0,
+      10.625
+     ],
+     "texture": "#bottles"
+    }
+   }
+  },
+  {
+   "from": [
+    6.25,
+    1.5,
+    5.9
+   ],
+   "to": [
+    9.75,
+    5.0,
+    6
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.45,
+      8.0,
+      12.5,
+      9.75
+     ],
+     "texture": "#bottles"
+    },
+    "east": {
+     "uv": [
+      13.0,
+      8.0,
+      13.05,
+      9.75
+     ],
+     "texture": "#bottles"
+    },
+    "down": {
+     "uv": [
+      0.125,
+      13.0,
+      1.875,
+      13.05
+     ],
+     "texture": "#bottles"
+    },
+    "up": {
+     "uv": [
+      2.125,
+      13.45,
+      3.875,
+      13.5
+     ],
+     "texture": "#bottles"
+    },
+    "north": {
+     "uv": [
+      0,
+      0,
+      7,
+      7
+     ],
+     "texture": "#label_red_wine"
+    }
+   }
+  },
+  {
+   "from": [
+    6.25,
+    1.5,
+    10
+   ],
+   "to": [
+    9.75,
+    5.0,
+    10.1
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.0,
+      8.0,
+      13.05,
+      9.75
+     ],
+     "texture": "#bottles"
+    },
+    "east": {
+     "uv": [
+      12.45,
+      8.0,
+      12.5,
+      9.75
+     ],
+     "texture": "#bottles"
+    },
+    "down": {
+     "uv": [
+      0.125,
+      13.45,
+      1.875,
+      13.5
+     ],
+     "texture": "#bottles"
+    },
+    "up": {
+     "uv": [
+      2.125,
+      13.0,
+      3.875,
+      13.05
+     ],
+     "texture": "#bottles"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      7,
+      7
+     ],
+     "texture": "#label_red_wine"
+    }
+   }
+  }
+ ],
+ "display": {
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "translation": [
+    0.0,
+    1.4,
+    0.0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    225,
+    0
+   ],
+   "translation": [
+    0.0,
+    1.4,
+    0.0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    72,
+    -90,
+    0
+   ],
+   "translation": [
+    0,
+    0.95,
+    2.89
+   ],
+   "scale": [
+    0.38,
+    0.38,
+    0.38
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0.0,
+    2.82,
+    0.0
+   ],
+   "scale": [
+    0.27,
+    0.27,
+    0.27
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0.0,
+    1.36,
+    0.0
+   ],
+   "scale": [
+    0.55,
+    0.55,
+    0.55
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    72,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    0.95,
+    2.89
+   ],
+   "scale": [
+    0.38,
+    0.38,
+    0.38
+   ]
+  }
+ }
+}

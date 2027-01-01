@@ -1,0 +1,77 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "black_iron": "nookworks:block/black_iron",
+  "particle": "nookworks:block/black_iron"
+ },
+ "elements": [
+  {
+   "from": [
+    6.5,
+    15,
+    6.5
+   ],
+   "to": [
+    9.5,
+    16,
+    9.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.5,
+      0,
+      9.5,
+      1
+     ],
+     "texture": "#black_iron"
+    },
+    "east": {
+     "uv": [
+      6.5,
+      0,
+      9.5,
+      1
+     ],
+     "texture": "#black_iron"
+    },
+    "down": {
+     "uv": [
+      6.5,
+      6.5,
+      9.5,
+      9.5
+     ],
+     "texture": "#black_iron"
+    },
+    "up": {
+     "uv": [
+      6.5,
+      6.5,
+      9.5,
+      9.5
+     ],
+     "texture": "#black_iron"
+    },
+    "north": {
+     "uv": [
+      6.5,
+      0,
+      9.5,
+      1
+     ],
+     "texture": "#black_iron"
+    },
+    "south": {
+     "uv": [
+      6.5,
+      0,
+      9.5,
+      1
+     ],
+     "texture": "#black_iron"
+    }
+   }
+  }
+ ]
+}

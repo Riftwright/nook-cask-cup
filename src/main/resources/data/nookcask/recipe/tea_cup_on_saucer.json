@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "misc",
+  "input": "nookcask:saucerless_tea_cup",
+  "material": "nookcask:saucer",
+  "result": {
+    "id": "nookcask:tea_cup"
+  }
+}

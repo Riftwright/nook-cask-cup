@@ -1,0 +1,263 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "bottler": "nookcask:block/machine/bottler",
+  "particle": "nookcask:block/kit/iron"
+ },
+ "elements": [
+  {
+   "from": [
+    15,
+    7.05,
+    7.05
+   ],
+   "to": [
+    16,
+    8.95,
+    8.95
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.0125,
+      11.5125,
+      12.4875,
+      11.9875
+     ],
+     "texture": "#bottler"
+    },
+    "down": {
+     "uv": [
+      14.5,
+      11.5125,
+      14.75,
+      11.9875
+     ],
+     "texture": "#bottler"
+    },
+    "up": {
+     "uv": [
+      15.0,
+      11.5125,
+      15.25,
+      11.9875
+     ],
+     "texture": "#bottler"
+    },
+    "north": {
+     "uv": [
+      15.5,
+      11.5125,
+      15.75,
+      11.9875
+     ],
+     "texture": "#bottler"
+    },
+    "south": {
+     "uv": [
+      0.0,
+      12.0125,
+      0.25,
+      12.4875
+     ],
+     "texture": "#bottler"
+    }
+   }
+  },
+  {
+   "from": [
+    16,
+    9,
+    7.5
+   ],
+   "to": [
+    17,
+    14,
+    8.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.625,
+      5.5,
+      12.875,
+      6.75
+     ],
+     "texture": "#bottler"
+    },
+    "east": {
+     "uv": [
+      13.125,
+      5.5,
+      13.375,
+      6.75
+     ],
+     "texture": "#bottler"
+    },
+    "up": {
+     "uv": [
+      0.5,
+      12.125,
+      0.75,
+      12.375
+     ],
+     "texture": "#bottler"
+    },
+    "north": {
+     "uv": [
+      14.0,
+      5.5,
+      14.25,
+      6.75
+     ],
+     "texture": "#bottler"
+    },
+    "south": {
+     "uv": [
+      14.5,
+      5.5,
+      14.75,
+      6.75
+     ],
+     "texture": "#bottler"
+    }
+   }
+  },
+  {
+   "from": [
+    16,
+    7,
+    7
+   ],
+   "to": [
+    17,
+    9,
+    9
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.5,
+      11.5,
+      13.0,
+      12.0
+     ],
+     "texture": "#bottler"
+    },
+    "east": {
+     "uv": [
+      13.0,
+      11.5,
+      13.5,
+      12.0
+     ],
+     "texture": "#bottler"
+    },
+    "down": {
+     "uv": [
+      1.0,
+      12.0,
+      1.25,
+      12.5
+     ],
+     "texture": "#bottler"
+    },
+    "up": {
+     "uv": [
+      0.5,
+      12.0,
+      0.75,
+      12.5
+     ],
+     "texture": "#bottler"
+    },
+    "north": {
+     "uv": [
+      1.5,
+      12.0,
+      1.75,
+      12.5
+     ],
+     "texture": "#bottler"
+    },
+    "south": {
+     "uv": [
+      2.0,
+      12.0,
+      2.25,
+      12.5
+     ],
+     "texture": "#bottler"
+    }
+   }
+  },
+  {
+   "from": [
+    17,
+    12,
+    7
+   ],
+   "to": [
+    18,
+    14,
+    9
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.5,
+      11.5,
+      14.0,
+      12.0
+     ],
+     "texture": "#bottler"
+    },
+    "east": {
+     "uv": [
+      13.5,
+      11.5,
+      14.0,
+      12.0
+     ],
+     "texture": "#bottler"
+    },
+    "down": {
+     "uv": [
+      2.5,
+      12.0,
+      2.75,
+      12.5
+     ],
+     "texture": "#bottler"
+    },
+    "up": {
+     "uv": [
+      3.0,
+      12.0,
+      3.25,
+      12.5
+     ],
+     "texture": "#bottler"
+    },
+    "north": {
+     "uv": [
+      3.5,
+      12.0,
+      3.75,
+      12.5
+     ],
+     "texture": "#bottler"
+    },
+    "south": {
+     "uv": [
+      3.5,
+      12.0,
+      3.75,
+      12.5
+     ],
+     "texture": "#bottler"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "fermentation_tank": "nookcask:block/machine/fermentation_tank",
+  "particle": "nookcask:block/kit/gold"
+ },
+ "elements": [
+  {
+   "from": [
+    7.0,
+    31,
+    7.0
+   ],
+   "to": [
+    9.0,
+    32,
+    9.0
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      8.5,
+      11.5,
+      8.75,
+      11.75
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "east": {
+     "uv": [
+      8.5,
+      11.5,
+      8.75,
+      11.75
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "down": {
+     "uv": [
+      6.5,
+      10.0,
+      6.75,
+      10.5
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "up": {
+     "uv": [
+      6.75,
+      10.0,
+      7.0,
+      10.5
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "north": {
+     "uv": [
+      8.5,
+      11.5,
+      8.75,
+      11.75
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "south": {
+     "uv": [
+      8.5,
+      11.5,
+      8.75,
+      11.75
+     ],
+     "texture": "#fermentation_tank"
+    }
+   }
+  }
+ ]
+}

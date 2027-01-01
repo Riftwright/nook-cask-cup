@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:back_bar_shelf",
+  "key": {
+    "S": "minecraft:pale_oak_slab",
+    "P": "minecraft:pale_oak_planks",
+    "N": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "SSS",
+    "PPP",
+    "SNS"
+  ],
+  "result": {
+    "id": "nookcask:pale_oak_back_bar_shelf",
+    "count": 2
+  }
+}

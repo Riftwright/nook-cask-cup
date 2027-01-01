@@ -1,0 +1,224 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "age": "0"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_seedling"
+      }
+    },
+    {
+      "when": {
+        "age": "1"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_young"
+      }
+    },
+    {
+      "when": {
+        "age": "2"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush"
+      }
+    },
+    {
+      "when": {
+        "age": "3"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_flushing"
+      }
+    },
+    {
+      "when": {
+        "age": "3"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_shoots"
+      }
+    },
+    {
+      "when": {
+        "age": "2",
+        "north": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_arm",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "3",
+        "north": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_flushing_arm",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "2",
+        "north": "true",
+        "east": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_corner",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "3",
+        "north": "true",
+        "east": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_flushing_corner",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "2",
+        "east": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_arm",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "3",
+        "east": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_flushing_arm",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "2",
+        "east": "true",
+        "south": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_corner",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "3",
+        "east": "true",
+        "south": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_flushing_corner",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "2",
+        "south": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_arm",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "3",
+        "south": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_flushing_arm",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "2",
+        "south": "true",
+        "west": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_corner",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "3",
+        "south": "true",
+        "west": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_flushing_corner",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "2",
+        "west": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_arm",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "3",
+        "west": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_flushing_arm",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "2",
+        "west": "true",
+        "north": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_corner",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "age": "3",
+        "west": "true",
+        "north": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/tea_bush_flushing_corner",
+        "y": 270,
+        "uvlock": true
+      }
+    }
+  ]
+}

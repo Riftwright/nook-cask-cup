@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "nookcask:item/coffee_bottle_fill",
+    "layer1": "minecraft:item/glass_bottle"
+  }
+}

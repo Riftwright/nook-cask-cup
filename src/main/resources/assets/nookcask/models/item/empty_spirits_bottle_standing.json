@@ -1,0 +1,300 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "glass_spirits": "nookcask:block/kit/glass_spirits",
+  "particle": "nookcask:block/kit/glass_spirits"
+ },
+ "elements": [
+  {
+   "from": [
+    5,
+    0,
+    6
+   ],
+   "to": [
+    11,
+    6,
+    10
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6,
+      10,
+      10,
+      16
+     ],
+     "texture": "#glass_spirits"
+    },
+    "east": {
+     "uv": [
+      6,
+      10,
+      10,
+      16
+     ],
+     "texture": "#glass_spirits"
+    },
+    "down": {
+     "uv": [
+      5,
+      6,
+      11,
+      10
+     ],
+     "texture": "#glass_spirits"
+    },
+    "up": {
+     "uv": [
+      5,
+      6,
+      11,
+      10
+     ],
+     "texture": "#glass_spirits"
+    },
+    "north": {
+     "uv": [
+      5,
+      10,
+      11,
+      16
+     ],
+     "texture": "#glass_spirits"
+    },
+    "south": {
+     "uv": [
+      5,
+      10,
+      11,
+      16
+     ],
+     "texture": "#glass_spirits"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    6,
+    6.5
+   ],
+   "to": [
+    10,
+    7,
+    9.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.5,
+      9,
+      9.5,
+      10
+     ],
+     "texture": "#glass_spirits"
+    },
+    "east": {
+     "uv": [
+      6.5,
+      9,
+      9.5,
+      10
+     ],
+     "texture": "#glass_spirits"
+    },
+    "up": {
+     "uv": [
+      6,
+      6.5,
+      10,
+      9.5
+     ],
+     "texture": "#glass_spirits"
+    },
+    "north": {
+     "uv": [
+      6,
+      9,
+      10,
+      10
+     ],
+     "texture": "#glass_spirits"
+    },
+    "south": {
+     "uv": [
+      6,
+      9,
+      10,
+      10
+     ],
+     "texture": "#glass_spirits"
+    }
+   }
+  },
+  {
+   "from": [
+    7.0,
+    7,
+    7.0
+   ],
+   "to": [
+    9.0,
+    8.5,
+    9.0
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      7.0,
+      7.5,
+      9.0,
+      9.0
+     ],
+     "texture": "#glass_spirits"
+    },
+    "east": {
+     "uv": [
+      7.0,
+      7.5,
+      9.0,
+      9.0
+     ],
+     "texture": "#glass_spirits"
+    },
+    "up": {
+     "uv": [
+      7.0,
+      7.0,
+      9.0,
+      9.0
+     ],
+     "texture": "#glass_spirits"
+    },
+    "north": {
+     "uv": [
+      7.0,
+      7.5,
+      9.0,
+      9.0
+     ],
+     "texture": "#glass_spirits"
+    },
+    "south": {
+     "uv": [
+      7.0,
+      7.5,
+      9.0,
+      9.0
+     ],
+     "texture": "#glass_spirits"
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:translucent",
+ "display": {
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "translation": [
+    0.0,
+    2.47,
+    0.0
+   ],
+   "scale": [
+    0.47,
+    0.47,
+    0.47
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    225,
+    0
+   ],
+   "translation": [
+    0.0,
+    2.47,
+    0.0
+   ],
+   "scale": [
+    0.47,
+    0.47,
+    0.47
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    72,
+    -90,
+    0
+   ],
+   "translation": [
+    0,
+    1.67,
+    3.29
+   ],
+   "scale": [
+    0.44,
+    0.44,
+    0.44
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0.0,
+    2.18,
+    0.0
+   ],
+   "scale": [
+    0.35,
+    0.35,
+    0.35
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0.0,
+    2.65,
+    0.0
+   ],
+   "scale": [
+    0.71,
+    0.71,
+    0.71
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    72,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    1.67,
+    3.29
+   ],
+   "scale": [
+    0.44,
+    0.44,
+    0.44
+   ]
+  }
+ }
+}

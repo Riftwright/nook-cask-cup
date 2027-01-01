@@ -1,0 +1,16 @@
+{
+  "values": {
+    "nookcask:roasted_coffee_beans": {
+      "result": "nookcask:ground_coffee",
+      "turns": 3
+    },
+    "nookcask:roasted_cocoa_beans": {
+      "result": "nookcask:cocoa_powder",
+      "turns": 3
+    },
+    "nookcask:malt": {
+      "result": "nookcask:malt_grist",
+      "turns": 2
+    }
+  }
+}

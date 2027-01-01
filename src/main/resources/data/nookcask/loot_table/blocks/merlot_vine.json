@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:merlot_cutting"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "nookcask:merlot_vine",
+        "state": {
+          "half": "lower",
+          "age": {
+            "min": "0",
+            "max": "2"
+          }
+        }
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:merlot_cutting",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 2
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "nookcask:merlot_vine",
+        "state": {
+          "half": "lower",
+          "age": {
+            "min": "3",
+            "max": "5"
+          }
+        }
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:merlot_grapes",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 2
+            }
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "nookcask:merlot_vine",
+        "state": {
+          "half": "lower",
+          "age": "5"
+        }
+      }
+    }
+  ],
+  "random_sequence": "nookcask:blocks/merlot_vine"
+}

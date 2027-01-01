@@ -1,0 +1,7 @@
+{
+  "parent": "nookcask:block/template_wine_rack_r",
+  "textures": {
+    "planks": "minecraft:block/poplar_planks",
+    "particle": "minecraft:block/poplar_planks"
+  }
+}

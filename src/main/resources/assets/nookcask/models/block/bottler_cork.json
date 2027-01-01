@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "cork": "nookcask:block/cork",
+  "particle": "nookcask:block/cork"
+ },
+ "elements": [
+  {
+   "from": [
+    1.5,
+    6,
+    5.5
+   ],
+   "to": [
+    3.5,
+    8.5,
+    10.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      5.5,
+      7.5,
+      10.5,
+      10.0
+     ],
+     "texture": "#cork"
+    },
+    "east": {
+     "uv": [
+      5.5,
+      7.5,
+      10.5,
+      10.0
+     ],
+     "texture": "#cork"
+    },
+    "up": {
+     "uv": [
+      1.5,
+      5.5,
+      3.5,
+      10.5
+     ],
+     "texture": "#cork"
+    },
+    "north": {
+     "uv": [
+      12.5,
+      7.5,
+      14.5,
+      10.0
+     ],
+     "texture": "#cork"
+    },
+    "south": {
+     "uv": [
+      1.5,
+      7.5,
+      3.5,
+      10.0
+     ],
+     "texture": "#cork"
+    }
+   }
+  }
+ ]
+}

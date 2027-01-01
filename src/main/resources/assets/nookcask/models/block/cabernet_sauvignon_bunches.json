@@ -1,0 +1,76 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "nookcask:block/cabernet_sauvignon_bunches",
+    "bunches": "nookcask:block/cabernet_sauvignon_bunches"
+  },
+  "elements": [
+    {
+      "from": [
+        3.5,
+        2,
+        0
+      ],
+      "to": [
+        3.5,
+        11,
+        16
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            6,
+            16,
+            15
+          ],
+          "texture": "#bunches"
+        },
+        "east": {
+          "uv": [
+            16,
+            6,
+            0,
+            15
+          ],
+          "texture": "#bunches"
+        }
+      }
+    },
+    {
+      "from": [
+        12.5,
+        2,
+        0
+      ],
+      "to": [
+        12.5,
+        11,
+        16
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            6,
+            16,
+            15
+          ],
+          "texture": "#bunches"
+        },
+        "east": {
+          "uv": [
+            16,
+            6,
+            0,
+            15
+          ],
+          "texture": "#bunches"
+        }
+      }
+    }
+  ]
+}

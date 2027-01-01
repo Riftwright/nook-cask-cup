@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 985
+        },
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:barley_seeds",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 2
+            }
+          },
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:hop_rhizome",
+          "weight": 5
+        }
+      ]
+    }
+  ],
+  "random_sequence": "nookcask:sifting/dirt"
+}

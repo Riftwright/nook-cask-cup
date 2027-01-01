@@ -1,0 +1,200 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "basket_press": "nookcask:block/machine/basket_press",
+  "particle": "nookcask:block/kit/iron"
+ },
+ "elements": [
+  {
+   "from": [
+    4.03,
+    10.97,
+    0
+   ],
+   "to": [
+    11.97,
+    11.97,
+    1.03
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      15.0,
+      10.0075,
+      15.2575,
+      10.2575
+     ],
+     "texture": "#basket_press"
+    },
+    "east": {
+     "uv": [
+      15.7425,
+      10.0075,
+      16.0,
+      10.2575
+     ],
+     "texture": "#basket_press"
+    },
+    "up": {
+     "uv": [
+      2.5075,
+      9.0,
+      4.4925,
+      9.2575
+     ],
+     "texture": "#basket_press"
+    },
+    "south": {
+     "uv": [
+      4.5075,
+      9.0075,
+      6.4925,
+      9.2575
+     ],
+     "texture": "#basket_press"
+    }
+   }
+  },
+  {
+   "from": [
+    4.03,
+    4.03,
+    0
+   ],
+   "to": [
+    5.03,
+    10.97,
+    1.03
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.5,
+      4.0075,
+      6.7575,
+      5.7425
+     ],
+     "texture": "#basket_press"
+    },
+    "down": {
+     "uv": [
+      7.5075,
+      10.2425,
+      7.7575,
+      10.5
+     ],
+     "texture": "#basket_press"
+    },
+    "south": {
+     "uv": [
+      7.0075,
+      4.0075,
+      7.2575,
+      5.7425
+     ],
+     "texture": "#basket_press"
+    }
+   }
+  },
+  {
+   "from": [
+    10.97,
+    4.03,
+    0
+   ],
+   "to": [
+    11.97,
+    10.97,
+    1.03
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      7.7425,
+      4.0075,
+      8.0,
+      5.7425
+     ],
+     "texture": "#basket_press"
+    },
+    "down": {
+     "uv": [
+      7.7425,
+      10.2425,
+      7.9925,
+      10.5
+     ],
+     "texture": "#basket_press"
+    },
+    "south": {
+     "uv": [
+      8.2425,
+      4.0075,
+      8.4925,
+      5.7425
+     ],
+     "texture": "#basket_press"
+    }
+   }
+  },
+  {
+   "from": [
+    5.03,
+    2.97,
+    0
+   ],
+   "to": [
+    10.97,
+    10.97,
+    1.93
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0.5,
+      4.0075,
+      0.9825,
+      6.0075
+     ],
+     "texture": "#basket_press"
+    },
+    "east": {
+     "uv": [
+      1.0175,
+      4.0075,
+      1.5,
+      6.0075
+     ],
+     "texture": "#basket_press"
+    },
+    "down": {
+     "uv": [
+      1.5075,
+      9.5175,
+      2.9925,
+      10.0
+     ],
+     "texture": "#basket_press"
+    },
+    "up": {
+     "uv": [
+      3.0075,
+      9.5,
+      4.4925,
+      9.9825
+     ],
+     "texture": "#basket_press"
+    },
+    "south": {
+     "uv": [
+      11.5075,
+      0.0075,
+      12.9925,
+      2.0075
+     ],
+     "texture": "#basket_press"
+    }
+   }
+  }
+ ]
+}

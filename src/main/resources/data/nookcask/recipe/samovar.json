@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "nookworks:available",
+      "items": [
+        "nookworks:thin_rope",
+        "nookworks:brass_ingot"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:ingots/brass",
+    "U": "minecraft:bucket",
+    "F": "minecraft:furnace"
+  },
+  "pattern": [
+    " B ",
+    "BUB",
+    "BFB"
+  ],
+  "result": {
+    "id": "nookcask:samovar",
+    "count": 1
+  }
+}

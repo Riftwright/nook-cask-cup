@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "cocoa_pot": "nookcask:block/machine/cocoa_pot",
+  "particle": "nookcask:block/kit/brass"
+ },
+ "elements": [
+  {
+   "from": [
+    4.03,
+    4.03,
+    14.97
+   ],
+   "to": [
+    11.97,
+    11.97,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      4.7425,
+      2.5075,
+      5.0,
+      4.4925
+     ],
+     "texture": "#cocoa_pot"
+    },
+    "east": {
+     "uv": [
+      4.0,
+      2.5075,
+      4.2575,
+      4.4925
+     ],
+     "texture": "#cocoa_pot"
+    },
+    "down": {
+     "uv": [
+      0.0075,
+      8.0,
+      1.9925,
+      8.2575
+     ],
+     "texture": "#cocoa_pot"
+    },
+    "up": {
+     "uv": [
+      2.0075,
+      8.2425,
+      3.9925,
+      8.5
+     ],
+     "texture": "#cocoa_pot"
+    },
+    "north": {
+     "uv": [
+      2.0075,
+      2.5075,
+      3.9925,
+      4.4925
+     ],
+     "texture": "#cocoa_pot"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "values": {
+    "nookcask:rolled_tea_leaves": {
+      "result": "nookcask:oxidized_tea_leaves",
+      "ticks": 2400
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:bar_counter",
+  "key": {
+    "S": "minecraft:mangrove_slab",
+    "P": "minecraft:mangrove_planks",
+    "N": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "SSS",
+    "PPP",
+    "PNP"
+  ],
+  "result": {
+    "id": "nookcask:mangrove_bar_counter",
+    "count": 3
+  }
+}

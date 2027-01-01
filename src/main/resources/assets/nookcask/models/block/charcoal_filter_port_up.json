@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "charcoal_filter": "nookcask:block/machine/charcoal_filter",
+  "particle": "nookcask:block/kit/brass"
+ },
+ "elements": [
+  {
+   "from": [
+    4.03,
+    14.97,
+    4.03
+   ],
+   "to": [
+    11.97,
+    16,
+    11.97
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.0075,
+      11.0,
+      7.9925,
+      11.2575
+     ],
+     "texture": "#charcoal_filter"
+    },
+    "east": {
+     "uv": [
+      6.0075,
+      11.0,
+      7.9925,
+      11.2575
+     ],
+     "texture": "#charcoal_filter"
+    },
+    "down": {
+     "uv": [
+      9.5075,
+      6.0075,
+      11.4925,
+      7.9925
+     ],
+     "texture": "#charcoal_filter"
+    },
+    "north": {
+     "uv": [
+      6.0075,
+      11.0,
+      7.9925,
+      11.2575
+     ],
+     "texture": "#charcoal_filter"
+    },
+    "south": {
+     "uv": [
+      6.0075,
+      11.0,
+      7.9925,
+      11.2575
+     ],
+     "texture": "#charcoal_filter"
+    }
+   }
+  }
+ ]
+}

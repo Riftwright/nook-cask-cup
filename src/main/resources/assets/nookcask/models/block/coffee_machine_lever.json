@@ -1,0 +1,136 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "coffee_machine": "nookcask:block/machine/coffee_machine",
+  "particle": "nookcask:block/kit/silver"
+ },
+ "elements": [
+  {
+   "from": [
+    7.5,
+    12,
+    3
+   ],
+   "to": [
+    8.5,
+    14.5,
+    4
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      10.0,
+      9.125,
+      10.25,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      10.0,
+      9.125,
+      10.25,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      1.125,
+      13.0,
+      1.375,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      1.625,
+      9.125,
+      1.875,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      1.625,
+      9.125,
+      1.875,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    14.5,
+    2.5
+   ],
+   "to": [
+    9,
+    16,
+    4.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      5.125,
+      11.0,
+      5.625,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      6.125,
+      11.0,
+      6.625,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      2.0,
+      9.125,
+      2.5,
+      9.625
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      2.5,
+      9.125,
+      3.0,
+      9.625
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      13.0,
+      11.0,
+      13.5,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      13.0,
+      11.0,
+      13.5,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  }
+ ]
+}

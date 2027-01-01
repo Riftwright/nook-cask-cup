@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "axis=z,half=lower": {
+      "model": "nookcask:block/trellis_wires_lower"
+    },
+    "axis=z,half=upper": {
+      "model": "nookcask:block/trellis_wires_upper"
+    },
+    "axis=x,half=lower": {
+      "model": "nookcask:block/trellis_wires_lower",
+      "y": 90
+    },
+    "axis=x,half=upper": {
+      "model": "nookcask:block/trellis_wires_upper",
+      "y": 90
+    }
+  }
+}

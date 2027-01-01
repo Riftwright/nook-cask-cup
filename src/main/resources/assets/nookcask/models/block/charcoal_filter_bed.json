@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "charcoal_bed": "nookcask:block/charcoal_bed",
+  "particle": "nookcask:block/charcoal_bed"
+ },
+ "elements": [
+  {
+   "from": [
+    5.5,
+    4.25,
+    2.9
+   ],
+   "to": [
+    10.5,
+    10.75,
+    4.9
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      2.9,
+      5.25,
+      4.9,
+      11.75
+     ],
+     "texture": "#charcoal_bed"
+    },
+    "east": {
+     "uv": [
+      11.1,
+      5.25,
+      13.1,
+      11.75
+     ],
+     "texture": "#charcoal_bed"
+    },
+    "up": {
+     "uv": [
+      5.5,
+      2.9,
+      10.5,
+      4.9
+     ],
+     "texture": "#charcoal_bed"
+    },
+    "north": {
+     "uv": [
+      5,
+      5,
+      10,
+      11.5
+     ],
+     "texture": "#charcoal_bed"
+    },
+    "south": {
+     "uv": [
+      5,
+      5,
+      10,
+      11.5
+     ],
+     "texture": "#charcoal_bed"
+    }
+   }
+  }
+ ]
+}

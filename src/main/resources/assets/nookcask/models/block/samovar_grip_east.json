@@ -1,0 +1,195 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "samovar": "nookcask:block/machine/samovar",
+  "particle": "nookcask:block/kit/dark"
+ },
+ "elements": [
+  {
+   "from": [
+    14,
+    9,
+    10
+   ],
+   "to": [
+    15,
+    11,
+    11
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      1.0,
+      9.0,
+      1.25,
+      9.5
+     ],
+     "texture": "#samovar"
+    },
+    "east": {
+     "uv": [
+      1.5,
+      9.0,
+      1.75,
+      9.5
+     ],
+     "texture": "#samovar"
+    },
+    "north": {
+     "uv": [
+      0.0,
+      9.0,
+      0.25,
+      9.5
+     ],
+     "texture": "#samovar"
+    },
+    "south": {
+     "uv": [
+      0.0,
+      9.0,
+      0.25,
+      9.5
+     ],
+     "texture": "#samovar"
+    }
+   }
+  },
+  {
+   "from": [
+    13,
+    8,
+    10
+   ],
+   "to": [
+    15,
+    9,
+    11
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      1.5,
+      12.0,
+      1.75,
+      12.25
+     ],
+     "texture": "#samovar"
+    },
+    "east": {
+     "uv": [
+      2.0,
+      12.0,
+      2.25,
+      12.25
+     ],
+     "texture": "#samovar"
+    },
+    "down": {
+     "uv": [
+      5.0,
+      11.5,
+      5.5,
+      11.75
+     ],
+     "texture": "#samovar"
+    },
+    "up": {
+     "uv": [
+      1.0,
+      12.0,
+      1.5,
+      12.25
+     ],
+     "texture": "#samovar"
+    },
+    "north": {
+     "uv": [
+      15.5,
+      11.5,
+      16.0,
+      11.75
+     ],
+     "texture": "#samovar"
+    },
+    "south": {
+     "uv": [
+      15.0,
+      11.5,
+      15.5,
+      11.75
+     ],
+     "texture": "#samovar"
+    }
+   }
+  },
+  {
+   "from": [
+    13,
+    11,
+    10
+   ],
+   "to": [
+    15,
+    12,
+    11
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      1.5,
+      12.0,
+      1.75,
+      12.25
+     ],
+     "texture": "#samovar"
+    },
+    "east": {
+     "uv": [
+      5.5,
+      12.0,
+      5.75,
+      12.25
+     ],
+     "texture": "#samovar"
+    },
+    "down": {
+     "uv": [
+      5.0,
+      11.5,
+      5.5,
+      11.75
+     ],
+     "texture": "#samovar"
+    },
+    "up": {
+     "uv": [
+      4.5,
+      11.5,
+      5.0,
+      11.75
+     ],
+     "texture": "#samovar"
+    },
+    "north": {
+     "uv": [
+      0.5,
+      12.0,
+      1.0,
+      12.25
+     ],
+     "texture": "#samovar"
+    },
+    "south": {
+     "uv": [
+      0.0,
+      12.0,
+      0.5,
+      12.25
+     ],
+     "texture": "#samovar"
+    }
+   }
+  }
+ ]
+}

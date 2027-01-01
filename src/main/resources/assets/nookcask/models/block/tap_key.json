@@ -1,0 +1,136 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "tap_key": "nookcask:block/machine/tap_key",
+  "particle": "nookcask:block/kit/gold"
+ },
+ "elements": [
+  {
+   "from": [
+    7.5,
+    11,
+    2.5
+   ],
+   "to": [
+    8.5,
+    12,
+    3.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      14.5,
+      0.0,
+      15.5,
+      1.0
+     ],
+     "texture": "#tap_key"
+    },
+    "east": {
+     "uv": [
+      14.5,
+      0.0,
+      15.5,
+      1.0
+     ],
+     "texture": "#tap_key"
+    },
+    "down": {
+     "uv": [
+      8.5,
+      0.5,
+      9.5,
+      1.5
+     ],
+     "texture": "#tap_key"
+    },
+    "north": {
+     "uv": [
+      0.5,
+      2.0,
+      1.5,
+      3.0
+     ],
+     "texture": "#tap_key"
+    },
+    "south": {
+     "uv": [
+      0.5,
+      2.0,
+      1.5,
+      3.0
+     ],
+     "texture": "#tap_key"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    12,
+    2.5
+   ],
+   "to": [
+    10,
+    13,
+    3.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      2.5,
+      2.0,
+      3.5,
+      3.0
+     ],
+     "texture": "#tap_key"
+    },
+    "east": {
+     "uv": [
+      2.5,
+      2.0,
+      3.5,
+      3.0
+     ],
+     "texture": "#tap_key"
+    },
+    "down": {
+     "uv": [
+      0.0,
+      0.5,
+      4.0,
+      1.5
+     ],
+     "texture": "#tap_key"
+    },
+    "up": {
+     "uv": [
+      4.0,
+      0.5,
+      8.0,
+      1.5
+     ],
+     "texture": "#tap_key"
+    },
+    "north": {
+     "uv": [
+      10.0,
+      0.0,
+      14.0,
+      1.0
+     ],
+     "texture": "#tap_key"
+    },
+    "south": {
+     "uv": [
+      10.0,
+      0.0,
+      14.0,
+      1.0
+     ],
+     "texture": "#tap_key"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "values": {
+    "#nookcask:red_grapes": {
+      "liquid": "nookcask:red_must",
+      "amount": 250,
+      "turns": 4
+    }
+  }
+}

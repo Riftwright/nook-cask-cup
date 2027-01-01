@@ -1,0 +1,8 @@
+{
+  "parent": "nookcask:block/template_bar_stool",
+  "textures": {
+    "planks": "minecraft:block/cherry_planks",
+    "post": "minecraft:block/stripped_cherry_log",
+    "particle": "minecraft:block/cherry_planks"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "nookcask:block/grapevine_leaves_lower",
+    "outer": "nookcask:block/grapevine_leaves_lower",
+    "inner": "nookcask:block/grapevine_inner_lower"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        6,
+        0
+      ],
+      "to": [
+        4,
+        16,
+        16
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            10
+          ],
+          "texture": "#outer"
+        },
+        "east": {
+          "uv": [
+            16,
+            0,
+            0,
+            10
+          ],
+          "texture": "#outer"
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        6,
+        0
+      ],
+      "to": [
+        12,
+        16,
+        16
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            10
+          ],
+          "texture": "#outer"
+        },
+        "east": {
+          "uv": [
+            16,
+            0,
+            0,
+            10
+          ],
+          "texture": "#outer"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        6,
+        0
+      ],
+      "to": [
+        8,
+        16,
+        16
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            10
+          ],
+          "texture": "#inner"
+        },
+        "east": {
+          "uv": [
+            16,
+            0,
+            0,
+            10
+          ],
+          "texture": "#inner"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        6,
+        3
+      ],
+      "to": [
+        12,
+        16,
+        3
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            0,
+            4,
+            10
+          ],
+          "texture": "#inner"
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            12,
+            10
+          ],
+          "texture": "#inner"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        6,
+        13
+      ],
+      "to": [
+        12,
+        16,
+        13
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            0,
+            4,
+            10
+          ],
+          "texture": "#inner"
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            12,
+            10
+          ],
+          "texture": "#inner"
+        }
+      }
+    }
+  ]
+}

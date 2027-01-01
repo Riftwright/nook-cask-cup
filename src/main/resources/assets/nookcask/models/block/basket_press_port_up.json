@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "basket_press": "nookcask:block/machine/basket_press",
+  "particle": "nookcask:block/kit/brass"
+ },
+ "elements": [
+  {
+   "from": [
+    6.03,
+    15.22,
+    6.03
+   ],
+   "to": [
+    9.97,
+    16,
+    9.97
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      11.5075,
+      12.5,
+      12.4925,
+      12.695
+     ],
+     "texture": "#basket_press"
+    },
+    "east": {
+     "uv": [
+      11.5075,
+      12.5,
+      12.4925,
+      12.695
+     ],
+     "texture": "#basket_press"
+    },
+    "down": {
+     "uv": [
+      3.0075,
+      6.5075,
+      3.9925,
+      7.4925
+     ],
+     "texture": "#basket_press"
+    },
+    "north": {
+     "uv": [
+      11.5075,
+      12.5,
+      12.4925,
+      12.695
+     ],
+     "texture": "#basket_press"
+    },
+    "south": {
+     "uv": [
+      11.5075,
+      12.5,
+      12.4925,
+      12.695
+     ],
+     "texture": "#basket_press"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": {
+    "#nookcask:coffee_cherries": {
+      "result": "nookcask:green_coffee_beans",
+      "ticks": 12000
+    },
+    "#nookcask:tea_leaves": {
+      "result": "nookcask:withered_tea_leaves",
+      "ticks": 2400
+    }
+  }
+}

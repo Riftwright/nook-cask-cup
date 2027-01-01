@@ -1,0 +1,304 @@
+{
+  "variants": {
+    "end_left=false,end_right=false,facing=north,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight"
+    },
+    "end_left=false,end_right=true,facing=north,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_r"
+    },
+    "end_left=true,end_right=false,facing=north,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_l"
+    },
+    "end_left=true,end_right=true,facing=north,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_l_r"
+    },
+    "end_left=false,end_right=false,facing=north,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left"
+    },
+    "end_left=false,end_right=true,facing=north,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left"
+    },
+    "end_left=true,end_right=false,facing=north,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left"
+    },
+    "end_left=true,end_right=true,facing=north,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left"
+    },
+    "end_left=false,end_right=false,facing=north,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right"
+    },
+    "end_left=false,end_right=true,facing=north,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right"
+    },
+    "end_left=true,end_right=false,facing=north,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right"
+    },
+    "end_left=true,end_right=true,facing=north,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right"
+    },
+    "end_left=false,end_right=false,facing=north,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left"
+    },
+    "end_left=false,end_right=true,facing=north,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left_r"
+    },
+    "end_left=true,end_right=false,facing=north,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left"
+    },
+    "end_left=true,end_right=true,facing=north,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left_r"
+    },
+    "end_left=false,end_right=false,facing=north,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right"
+    },
+    "end_left=false,end_right=true,facing=north,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right"
+    },
+    "end_left=true,end_right=false,facing=north,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right_l"
+    },
+    "end_left=true,end_right=true,facing=north,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right_l"
+    },
+    "end_left=false,end_right=false,facing=east,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight",
+      "y": 90
+    },
+    "end_left=false,end_right=true,facing=east,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_r",
+      "y": 90
+    },
+    "end_left=true,end_right=false,facing=east,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_l",
+      "y": 90
+    },
+    "end_left=true,end_right=true,facing=east,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_l_r",
+      "y": 90
+    },
+    "end_left=false,end_right=false,facing=east,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 90
+    },
+    "end_left=false,end_right=true,facing=east,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 90
+    },
+    "end_left=true,end_right=false,facing=east,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 90
+    },
+    "end_left=true,end_right=true,facing=east,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 90
+    },
+    "end_left=false,end_right=false,facing=east,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 90
+    },
+    "end_left=false,end_right=true,facing=east,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 90
+    },
+    "end_left=true,end_right=false,facing=east,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 90
+    },
+    "end_left=true,end_right=true,facing=east,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 90
+    },
+    "end_left=false,end_right=false,facing=east,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left",
+      "y": 90
+    },
+    "end_left=false,end_right=true,facing=east,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left_r",
+      "y": 90
+    },
+    "end_left=true,end_right=false,facing=east,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left",
+      "y": 90
+    },
+    "end_left=true,end_right=true,facing=east,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left_r",
+      "y": 90
+    },
+    "end_left=false,end_right=false,facing=east,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right",
+      "y": 90
+    },
+    "end_left=false,end_right=true,facing=east,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right",
+      "y": 90
+    },
+    "end_left=true,end_right=false,facing=east,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right_l",
+      "y": 90
+    },
+    "end_left=true,end_right=true,facing=east,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right_l",
+      "y": 90
+    },
+    "end_left=false,end_right=false,facing=south,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight",
+      "y": 180
+    },
+    "end_left=false,end_right=true,facing=south,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_r",
+      "y": 180
+    },
+    "end_left=true,end_right=false,facing=south,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_l",
+      "y": 180
+    },
+    "end_left=true,end_right=true,facing=south,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_l_r",
+      "y": 180
+    },
+    "end_left=false,end_right=false,facing=south,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 180
+    },
+    "end_left=false,end_right=true,facing=south,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 180
+    },
+    "end_left=true,end_right=false,facing=south,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 180
+    },
+    "end_left=true,end_right=true,facing=south,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 180
+    },
+    "end_left=false,end_right=false,facing=south,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 180
+    },
+    "end_left=false,end_right=true,facing=south,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 180
+    },
+    "end_left=true,end_right=false,facing=south,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 180
+    },
+    "end_left=true,end_right=true,facing=south,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 180
+    },
+    "end_left=false,end_right=false,facing=south,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left",
+      "y": 180
+    },
+    "end_left=false,end_right=true,facing=south,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left_r",
+      "y": 180
+    },
+    "end_left=true,end_right=false,facing=south,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left",
+      "y": 180
+    },
+    "end_left=true,end_right=true,facing=south,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left_r",
+      "y": 180
+    },
+    "end_left=false,end_right=false,facing=south,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right",
+      "y": 180
+    },
+    "end_left=false,end_right=true,facing=south,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right",
+      "y": 180
+    },
+    "end_left=true,end_right=false,facing=south,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right_l",
+      "y": 180
+    },
+    "end_left=true,end_right=true,facing=south,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right_l",
+      "y": 180
+    },
+    "end_left=false,end_right=false,facing=west,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight",
+      "y": 270
+    },
+    "end_left=false,end_right=true,facing=west,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_r",
+      "y": 270
+    },
+    "end_left=true,end_right=false,facing=west,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_l",
+      "y": 270
+    },
+    "end_left=true,end_right=true,facing=west,shape=straight": {
+      "model": "nookcask:block/oak_bar_counter_straight_l_r",
+      "y": 270
+    },
+    "end_left=false,end_right=false,facing=west,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 270
+    },
+    "end_left=false,end_right=true,facing=west,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 270
+    },
+    "end_left=true,end_right=false,facing=west,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 270
+    },
+    "end_left=true,end_right=true,facing=west,shape=inner_left": {
+      "model": "nookcask:block/oak_bar_counter_inner_left",
+      "y": 270
+    },
+    "end_left=false,end_right=false,facing=west,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 270
+    },
+    "end_left=false,end_right=true,facing=west,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 270
+    },
+    "end_left=true,end_right=false,facing=west,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 270
+    },
+    "end_left=true,end_right=true,facing=west,shape=inner_right": {
+      "model": "nookcask:block/oak_bar_counter_inner_right",
+      "y": 270
+    },
+    "end_left=false,end_right=false,facing=west,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left",
+      "y": 270
+    },
+    "end_left=false,end_right=true,facing=west,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left_r",
+      "y": 270
+    },
+    "end_left=true,end_right=false,facing=west,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left",
+      "y": 270
+    },
+    "end_left=true,end_right=true,facing=west,shape=outer_left": {
+      "model": "nookcask:block/oak_bar_counter_outer_left_r",
+      "y": 270
+    },
+    "end_left=false,end_right=false,facing=west,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right",
+      "y": 270
+    },
+    "end_left=false,end_right=true,facing=west,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right",
+      "y": 270
+    },
+    "end_left=true,end_right=false,facing=west,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right_l",
+      "y": 270
+    },
+    "end_left=true,end_right=true,facing=west,shape=outer_right": {
+      "model": "nookcask:block/oak_bar_counter_outer_right_l",
+      "y": 270
+    }
+  }
+}

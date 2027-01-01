@@ -1,0 +1,6 @@
+{
+  "parent": "nookcask:block/coffee_shrub_star",
+  "textures": {
+    "plant": "nookcask:block/coffee_shrub_lower_0"
+  }
+}

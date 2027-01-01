@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "axis=x,regrowth=0": {
+      "model": "nookcask:block/stripped_cork_oak_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,regrowth=0": {
+      "model": "nookcask:block/stripped_cork_oak_log"
+    },
+    "axis=z,regrowth=0": {
+      "model": "nookcask:block/stripped_cork_oak_log_horizontal",
+      "x": 90
+    },
+    "axis=x,regrowth=1": {
+      "model": "nookcask:block/stripped_cork_oak_log_regrowth_1_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,regrowth=1": {
+      "model": "nookcask:block/stripped_cork_oak_log_regrowth_1"
+    },
+    "axis=z,regrowth=1": {
+      "model": "nookcask:block/stripped_cork_oak_log_regrowth_1_horizontal",
+      "x": 90
+    },
+    "axis=x,regrowth=2": {
+      "model": "nookcask:block/stripped_cork_oak_log_regrowth_2_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,regrowth=2": {
+      "model": "nookcask:block/stripped_cork_oak_log_regrowth_2"
+    },
+    "axis=z,regrowth=2": {
+      "model": "nookcask:block/stripped_cork_oak_log_regrowth_2_horizontal",
+      "x": 90
+    }
+  }
+}

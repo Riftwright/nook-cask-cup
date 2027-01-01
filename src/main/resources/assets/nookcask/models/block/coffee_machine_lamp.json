@@ -1,0 +1,78 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "lamp": "nookcask:block/machine_lamp_lit",
+  "particle": "nookcask:block/machine_lamp_lit"
+ },
+ "elements": [
+  {
+   "from": [
+    12.7,
+    6.45,
+    6.15
+   ],
+   "to": [
+    13.55,
+    7.3,
+    6.5
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      12.7,
+      9.5,
+      13.55,
+      9.85
+     ],
+     "texture": "#lamp"
+    },
+    "up": {
+     "uv": [
+      12.7,
+      6.15,
+      13.55,
+      6.5
+     ],
+     "texture": "#lamp"
+    },
+    "north": {
+     "uv": [
+      2.45,
+      8.7,
+      3.3,
+      9.55
+     ],
+     "texture": "#lamp"
+    },
+    "south": {
+     "uv": [
+      12.7,
+      8.7,
+      13.55,
+      9.55
+     ],
+     "texture": "#lamp"
+    },
+    "west": {
+     "uv": [
+      6.15,
+      8.7,
+      6.5,
+      9.55
+     ],
+     "texture": "#lamp"
+    },
+    "east": {
+     "uv": [
+      9.5,
+      8.7,
+      9.85,
+      9.55
+     ],
+     "texture": "#lamp"
+    }
+   },
+   "light_emission": 15
+  }
+ ]
+}

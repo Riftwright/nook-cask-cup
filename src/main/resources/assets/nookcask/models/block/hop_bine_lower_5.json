@@ -1,0 +1,6 @@
+{
+  "parent": "nookcask:block/hop_bine_planes",
+  "textures": {
+    "bine": "nookcask:block/hop_bine_lower_5"
+  }
+}

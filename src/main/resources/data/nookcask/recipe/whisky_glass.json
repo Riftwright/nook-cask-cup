@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#c:glass_panes/colorless",
+    "G": "#c:glass_blocks/colorless"
+  },
+  "pattern": [
+    "P P",
+    "GGG"
+  ],
+  "result": {
+    "id": "nookcask:whisky_glass",
+    "count": 6
+  }
+}

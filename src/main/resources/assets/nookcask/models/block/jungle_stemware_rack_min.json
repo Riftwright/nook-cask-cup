@@ -1,0 +1,7 @@
+{
+  "parent": "nookcask:block/template_stemware_rack_min",
+  "textures": {
+    "planks": "minecraft:block/jungle_planks",
+    "particle": "minecraft:block/jungle_planks"
+  }
+}

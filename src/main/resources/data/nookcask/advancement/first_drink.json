@@ -1,0 +1,25 @@
+{
+  "parent": "nookcask:harvest",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "nookcask:bottled_red_wine"
+    },
+    "title": {
+      "translate": "advancements.nookcask.first_drink.title"
+    },
+    "description": {
+      "translate": "advancements.nookcask.first_drink.description"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

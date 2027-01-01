@@ -1,0 +1,40 @@
+{
+  "values": {
+    "nookcask:red_wine_bottle": {
+      "color": "#81243d",
+      "vase": "spoils"
+    },
+    "nookcask:white_wine_bottle": {
+      "color": "#e7cc7b",
+      "vase": "spoils"
+    },
+    "nookcask:beer_bottle": {
+      "color": "#dd8b24",
+      "vase": "spoils"
+    },
+    "nookcask:whisky_bottle": {
+      "color": "#b95a18",
+      "vase": "spoils"
+    },
+    "nookcask:vodka_bottle": {
+      "color": "#dcebf3",
+      "vase": "spoils"
+    },
+    "nookcask:black_tea_bottle": {
+      "color": "#9f3d1d",
+      "vase": "spoils"
+    },
+    "nookcask:coffee_bottle": {
+      "color": "#3c2417",
+      "vase": "spoils"
+    },
+    "nookcask:hot_cocoa_bottle": {
+      "color": "#86503a",
+      "vase": "spoils"
+    },
+    "nookcask:milk_bottle": {
+      "color": "#f3efe4",
+      "vase": "spoils"
+    }
+  }
+}

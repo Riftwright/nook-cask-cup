@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "coffee_machine": "nookcask:block/machine/coffee_machine",
+  "particle": "nookcask:block/kit/steel"
+ },
+ "elements": [
+  {
+   "from": [
+    4.03,
+    4.03,
+    14.97
+   ],
+   "to": [
+    11.97,
+    11.97,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      8.2425,
+      2.5075,
+      8.5,
+      4.4925
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      8.5,
+      2.5075,
+      8.7575,
+      4.4925
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      13.5075,
+      9.0,
+      15.4925,
+      9.2575
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      6.0075,
+      10.7425,
+      7.9925,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      13.0075,
+      0.0075,
+      14.9925,
+      1.9925
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:stemware_rack",
+  "key": {
+    "S": "minecraft:poplar_slab",
+    "N": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "SSS",
+    "NNN"
+  ],
+  "result": {
+    "id": "nookcask:poplar_stemware_rack",
+    "count": 2
+  }
+}

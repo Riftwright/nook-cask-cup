@@ -1,0 +1,59 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "half": "lower"
+      },
+      "apply": {
+        "model": "nookcask:block/hop_bine_pole"
+      }
+    },
+    {
+      "when": {
+        "half": "upper"
+      },
+      "apply": {
+        "model": "nookcask:block/hop_bine_pole_top"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "north": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/hop_bine_wire"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "east": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/hop_bine_wire",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "south": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/hop_bine_wire",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "west": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/hop_bine_wire",
+        "y": 270
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "brew_kettle": "nookcask:block/machine/brew_kettle",
+  "particle": "nookcask:block/kit/brass"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    4.03,
+    4.03
+   ],
+   "to": [
+    1.03,
+    11.97,
+    11.97
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      5.5075,
+      4.0075,
+      7.4925,
+      5.9925
+     ],
+     "texture": "#brew_kettle"
+    },
+    "down": {
+     "uv": [
+      10.5,
+      4.0075,
+      10.7575,
+      5.9925
+     ],
+     "texture": "#brew_kettle"
+    },
+    "up": {
+     "uv": [
+      11.0,
+      4.0075,
+      11.2575,
+      5.9925
+     ],
+     "texture": "#brew_kettle"
+    },
+    "north": {
+     "uv": [
+      15.7425,
+      0.0075,
+      16.0,
+      1.9925
+     ],
+     "texture": "#brew_kettle"
+    },
+    "south": {
+     "uv": [
+      15.0,
+      0.0075,
+      15.2575,
+      1.9925
+     ],
+     "texture": "#brew_kettle"
+    }
+   }
+  }
+ ]
+}

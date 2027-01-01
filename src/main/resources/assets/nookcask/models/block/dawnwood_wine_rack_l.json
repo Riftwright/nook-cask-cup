@@ -1,0 +1,7 @@
+{
+  "parent": "nookcask:block/template_wine_rack_l",
+  "textures": {
+    "planks": "nookworks:block/dawnwood_planks",
+    "particle": "nookworks:block/dawnwood_planks"
+  }
+}

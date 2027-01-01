@@ -1,0 +1,98 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "half": "lower"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_post"
+      }
+    },
+    {
+      "when": {
+        "half": "upper"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_post_top"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "north": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_post_tie_lower"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "north": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_post_tie_upper"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "east": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_post_tie_lower",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "east": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_post_tie_upper",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "south": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_post_tie_lower",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "south": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_post_tie_upper",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "west": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_post_tie_lower",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "west": "true"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_post_tie_upper",
+        "y": 270
+      }
+    }
+  ]
+}

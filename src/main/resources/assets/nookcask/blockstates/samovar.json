@@ -1,0 +1,355 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "running": "false"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "running": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_lit"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_east": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_east"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_south": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_south"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_west": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_west"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_north": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_north"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "port_up": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_up"
+   }
+  },
+  {
+   "when": {
+    "port_west": "false",
+    "facing": "north"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_grip_west"
+   }
+  },
+  {
+   "when": {
+    "port_east": "false",
+    "facing": "north"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_grip_east"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "running": "false"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "running": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_lit",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_south": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_east",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_west": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_south",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_north": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_west",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_east": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_north",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "port_up": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_up",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "port_north": "false",
+    "facing": "east"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_grip_west",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "port_south": "false",
+    "facing": "east"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_grip_east",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "running": "false"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "running": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_lit",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_west": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_east",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_north": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_south",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_east": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_west",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_south": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_north",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "port_up": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_up",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "port_east": "false",
+    "facing": "south"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_grip_west",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "port_west": "false",
+    "facing": "south"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_grip_east",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "running": "false"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "running": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_lit",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_north": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_east",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_east": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_south",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_south": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_west",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_west": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_north",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "port_up": "true"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_port_up",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "port_south": "false",
+    "facing": "west"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_grip_west",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "port_north": "false",
+    "facing": "west"
+   },
+   "apply": {
+    "model": "nookcask:block/samovar_grip_east",
+    "y": 270
+   }
+  }
+ ]
+}

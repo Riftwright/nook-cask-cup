@@ -1,0 +1,65 @@
+license="${mod_license}"
+issueTrackerURL="https://github.com/Riftwright/nook-cask-cup/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/nook-cask-cup"
+iconFile="nookcask.png"
+authors="${mod_authors}"
+credits="Made with the help of AI, under the author's direction."
+enumExtensions="META-INF/enumextensions.json"
+description='''
+The drinks add-on to Nookworks and Nook Technology: grapes, barley, hops, tea, coffee and cork grown from the Sifter; a winery, a brewery and a distillery close to real ones; wine, beer, whisky, vodka, black tea, coffee and hot cocoa as liquids for tanks, pipes, buckets, bottles and cauldrons; glasses, mugs and cups to serve them in, and a bar and a café to serve them at.
+'''
+
+[[mixins]]
+config="nookcask.mixins.json"
+
+# a shader pack's table of blocks, with our plants in it
+[[mixins]]
+config="nookcask.iris.mixins.json"
+requiredMods=["iris"]
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},26.5)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="nookworks"
+    type="required"
+    versionRange="[${nookworks_version_floor},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="nooktech"
+    type="required"
+    versionRange="[${nooktech_version_floor},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="jei"
+    type="optional"
+    versionRange="[${jei_version_floor},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="jade"
+    type="optional"
+    versionRange="[${jade_version_floor},)"
+    ordering="NONE"
+    side="BOTH"

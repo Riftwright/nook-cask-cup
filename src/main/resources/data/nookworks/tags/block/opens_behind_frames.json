@@ -1,0 +1,19 @@
+{
+  "values": [
+    "nookcask:crusher_destemmer",
+    "nookcask:basket_press",
+    "nookcask:oak_cask",
+    "nookcask:malt_kiln",
+    "nookcask:brew_kettle",
+    "nookcask:charcoal_filter",
+    "nookcask:bottler",
+    "nookcask:coffee_roaster",
+    "nookcask:coffee_machine",
+    "nookcask:samovar",
+    "nookcask:cocoa_pot",
+    "nookcask:tea_roller",
+    "nookcask:tea_tray",
+    "nookcask:fermentation_tank",
+    "nookcask:pot_still"
+  ]
+}

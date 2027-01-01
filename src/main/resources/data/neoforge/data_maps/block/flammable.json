@@ -1,0 +1,272 @@
+{
+  "values": {
+    "nookcask:oak_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:spruce_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:birch_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:jungle_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:acacia_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:dark_oak_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:mangrove_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:cherry_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:pale_oak_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:poplar_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:bamboo_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:dawnwood_bar_counter": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:oak_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:spruce_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:birch_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:jungle_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:acacia_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:dark_oak_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:mangrove_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:cherry_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:pale_oak_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:poplar_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:bamboo_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:dawnwood_bar_stool": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:oak_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:spruce_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:birch_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:jungle_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:acacia_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:dark_oak_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:mangrove_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:cherry_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:pale_oak_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:poplar_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:bamboo_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:dawnwood_stemware_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:oak_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:spruce_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:birch_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:jungle_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:acacia_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:dark_oak_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:mangrove_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:cherry_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:pale_oak_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:poplar_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:bamboo_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:dawnwood_back_bar_shelf": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:oak_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:spruce_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:birch_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:jungle_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:acacia_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:dark_oak_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:mangrove_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:cherry_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:pale_oak_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:poplar_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:bamboo_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:dawnwood_wine_rack": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:cork_oak_log": {
+      "ignite_odds": 5,
+      "burn_odds": 5
+    },
+    "nookcask:cork_oak_wood": {
+      "ignite_odds": 5,
+      "burn_odds": 5
+    },
+    "nookcask:stripped_cork_oak_log": {
+      "ignite_odds": 5,
+      "burn_odds": 5
+    },
+    "nookcask:stripped_cork_oak_wood": {
+      "ignite_odds": 5,
+      "burn_odds": 5
+    },
+    "nookcask:cork_oak_leaves": {
+      "ignite_odds": 30,
+      "burn_odds": 60
+    },
+    "nookcask:trellis_post": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    },
+    "nookcask:hop_pole": {
+      "ignite_odds": 5,
+      "burn_odds": 20
+    }
+  }
+}

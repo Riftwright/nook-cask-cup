@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "malt_kiln": "nookcask:block/machine/malt_kiln",
+  "particle": "nookcask:block/kit/iron"
+ },
+ "elements": [
+  {
+   "from": [
+    4.03,
+    4.03,
+    14.97
+   ],
+   "to": [
+    11.97,
+    11.97,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      10.7425,
+      4.0075,
+      11.0,
+      5.9925
+     ],
+     "texture": "#malt_kiln"
+    },
+    "east": {
+     "uv": [
+      10.0,
+      4.0075,
+      10.2575,
+      5.9925
+     ],
+     "texture": "#malt_kiln"
+    },
+    "down": {
+     "uv": [
+      10.0075,
+      8.5,
+      11.9925,
+      8.7575
+     ],
+     "texture": "#malt_kiln"
+    },
+    "up": {
+     "uv": [
+      12.0075,
+      8.7425,
+      13.9925,
+      9.0
+     ],
+     "texture": "#malt_kiln"
+    },
+    "north": {
+     "uv": [
+      6.0075,
+      4.0075,
+      7.9925,
+      5.9925
+     ],
+     "texture": "#malt_kiln"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": {
+    "nookcask:malt_grist": {
+      "result": "nookcask:wort",
+      "hopped": "nookcask:hopped_wort",
+      "amount": 250,
+      "water": 250,
+      "ticks": 120,
+      "boil": 80
+    }
+  }
+}

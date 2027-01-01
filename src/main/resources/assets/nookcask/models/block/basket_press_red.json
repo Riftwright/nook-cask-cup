@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "grapes_red": "nookcask:block/grapes_red",
+  "particle": "nookcask:block/grapes_red"
+ },
+ "elements": [
+  {
+   "from": [
+    3.55,
+    3,
+    3.55
+   ],
+   "to": [
+    12.45,
+    11,
+    12.45
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.55,
+      5,
+      12.45,
+      13
+     ],
+     "texture": "#grapes_red"
+    },
+    "east": {
+     "uv": [
+      3.55,
+      5,
+      12.45,
+      13
+     ],
+     "texture": "#grapes_red"
+    },
+    "up": {
+     "uv": [
+      3.55,
+      3.55,
+      12.45,
+      12.45
+     ],
+     "texture": "#grapes_red"
+    },
+    "north": {
+     "uv": [
+      3.55,
+      5,
+      12.45,
+      13
+     ],
+     "texture": "#grapes_red"
+    },
+    "south": {
+     "uv": [
+      3.55,
+      5,
+      12.45,
+      13
+     ],
+     "texture": "#grapes_red"
+    }
+   }
+  }
+ ]
+}

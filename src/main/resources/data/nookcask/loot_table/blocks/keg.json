@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "nookcask:blocks/keg",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:keg",
+          "modifier": {
+            "type": "minecraft:copy_components",
+            "source": "block_entity",
+            "include": [
+              "nookworks:fluid_contents",
+              "minecraft:max_stack_size",
+              "minecraft:custom_name"
+            ]
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ]
+}

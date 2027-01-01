@@ -1,0 +1,21 @@
+{
+  "values": {
+    "#nookcask:white_grapes": {
+      "liquid": "nookcask:grape_juice",
+      "amount": 250,
+      "turns": 6,
+      "leftover": "nookcask:pomace",
+      "chance": 0.5
+    },
+    "nookcask:fermented_pomace": {
+      "liquid": "nookcask:red_wine",
+      "amount": 250,
+      "turns": 6,
+      "leftover": "nookcask:pomace"
+    },
+    "nookcask:curd": {
+      "turns": 8,
+      "leftover": "nookcask:cheese_wheel"
+    }
+  }
+}

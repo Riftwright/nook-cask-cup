@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "nookcask:item/beer_tap",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1647418
+      }
+    ]
+  }
+}

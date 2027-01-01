@@ -1,0 +1,3050 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "coffee_machine": "nookcask:block/machine/coffee_machine",
+  "machine_lamp": "nookcask:block/machine_lamp",
+  "particle": "nookcask:block/kit/casing",
+  "wax": "nookcask:block/kit/wax"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    0
+   ],
+   "to": [
+    15,
+    1,
+    7
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.0,
+      12.0,
+      7.75,
+      12.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      8.0,
+      12.0,
+      9.75,
+      12.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      10.0,
+      2.5,
+      13.5,
+      4.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      0.0,
+      4.5,
+      3.5,
+      6.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      0.5,
+      11.5,
+      4.0,
+      11.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    9
+   ],
+   "to": [
+    16,
+    2,
+    14
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      11.0,
+      10.5,
+      12.25,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      11.0,
+      10.5,
+      12.25,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      6.5,
+      4.5,
+      10.5,
+      5.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      10.5,
+      4.5,
+      14.5,
+      5.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    0,
+    14
+   ],
+   "to": [
+    14,
+    2,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      10.5,
+      9.0,
+      13.5,
+      9.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      0.0,
+      10.0,
+      3.0,
+      10.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      3.0,
+      10.0,
+      6.0,
+      10.5
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    0,
+    7
+   ],
+   "to": [
+    14,
+    2,
+    9
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      6.0,
+      10.0,
+      9.0,
+      10.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      9.0,
+      10.0,
+      12.0,
+      10.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      12.0,
+      10.0,
+      15.0,
+      10.5
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    2,
+    9
+   ],
+   "to": [
+    15,
+    11,
+    14
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.0,
+      0.0,
+      7.25,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      7.5,
+      0.0,
+      8.75,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    2,
+    14
+   ],
+   "to": [
+    14,
+    11,
+    15
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0.0,
+      0.0,
+      3.0,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    2,
+    8
+   ],
+   "to": [
+    14,
+    11,
+    9
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.0,
+      0.0,
+      6.0,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2,
+    7
+   ],
+   "to": [
+    2,
+    11,
+    9
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      9.0,
+      0.0,
+      9.5,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      9.5,
+      0.0,
+      10.0,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      10.0,
+      0.0,
+      10.5,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      10.5,
+      0.0,
+      11.0,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    7
+   ],
+   "to": [
+    2,
+    2,
+    9
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      15.5,
+      9.0,
+      16.0,
+      9.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      15.5,
+      10.5,
+      16.0,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      7.0,
+      11.0,
+      7.5,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    11,
+    7
+   ],
+   "to": [
+    2,
+    13,
+    9
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      7.5,
+      11.0,
+      8.0,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      8.0,
+      11.0,
+      8.5,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      8.5,
+      11.0,
+      9.0,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2,
+    14
+   ],
+   "to": [
+    2,
+    11,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      10.0,
+      0.0,
+      10.5,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      10.5,
+      0.0,
+      11.0,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      11.0,
+      0.0,
+      11.5,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      11.5,
+      0.0,
+      12.0,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    2,
+    2,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      9.0,
+      11.0,
+      9.5,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      15.5,
+      10.5,
+      16.0,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      15.5,
+      9.0,
+      16.0,
+      9.5
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    11,
+    14
+   ],
+   "to": [
+    2,
+    13,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      8.5,
+      11.0,
+      9.0,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      9.5,
+      11.0,
+      10.0,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      7.5,
+      11.0,
+      8.0,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    2,
+    7
+   ],
+   "to": [
+    16,
+    11,
+    9
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.0,
+      0.0,
+      12.5,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      9.0,
+      0.0,
+      9.5,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      12.5,
+      0.0,
+      13.0,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      11.0,
+      0.0,
+      11.5,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    0,
+    7
+   ],
+   "to": [
+    16,
+    2,
+    9
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      9.0,
+      11.0,
+      9.5,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      15.5,
+      10.5,
+      16.0,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      10.0,
+      11.0,
+      10.5,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    11,
+    7
+   ],
+   "to": [
+    16,
+    13,
+    9
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      8.5,
+      11.0,
+      9.0,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      10.5,
+      11.0,
+      11.0,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      11.0,
+      11.0,
+      11.5,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    2,
+    14
+   ],
+   "to": [
+    16,
+    11,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      11.0,
+      0.0,
+      11.5,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      11.5,
+      0.0,
+      12.0,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      10.5,
+      0.0,
+      11.0,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      10.0,
+      0.0,
+      10.5,
+      2.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      15.5,
+      9.0,
+      16.0,
+      9.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      15.5,
+      10.5,
+      16.0,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      9.0,
+      11.0,
+      9.5,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    11,
+    14
+   ],
+   "to": [
+    16,
+    13,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      7.5,
+      11.0,
+      8.0,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      11.5,
+      11.0,
+      12.0,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      8.5,
+      11.0,
+      9.0,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    11,
+    7
+   ],
+   "to": [
+    14,
+    12,
+    9
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      6.0,
+      10.0,
+      9.0,
+      10.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      4.0,
+      11.5,
+      7.0,
+      11.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    12,
+    7
+   ],
+   "to": [
+    14,
+    13,
+    8.75
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0.0,
+      10.5,
+      3.0,
+      10.9375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      7.0,
+      11.5,
+      10.0,
+      11.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    12,
+    8.75
+   ],
+   "to": [
+    4,
+    13,
+    9
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      15.5,
+      12.1875,
+      16.0,
+      12.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      11.0,
+      12.5,
+      11.5,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    12,
+    8.75
+   ],
+   "to": [
+    11,
+    13,
+    9
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      10.0,
+      12.1875,
+      11.5,
+      12.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    12,
+    8.75
+   ],
+   "to": [
+    14,
+    13,
+    9
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      11.5,
+      12.6875,
+      12.0,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      12.0,
+      12.5,
+      12.5,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    11,
+    14
+   ],
+   "to": [
+    14,
+    12,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      10.5,
+      9.0,
+      13.5,
+      9.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      10.0,
+      11.5,
+      13.0,
+      11.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    12,
+    14.25
+   ],
+   "to": [
+    14,
+    13,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      3.0,
+      10.5625,
+      6.0,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      13.0,
+      11.5,
+      16.0,
+      11.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    12,
+    14
+   ],
+   "to": [
+    4,
+    13,
+    14.25
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      15.5,
+      12.0,
+      16.0,
+      12.0625
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      12.0,
+      12.5,
+      12.5,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    12,
+    14
+   ],
+   "to": [
+    11,
+    13,
+    14.25
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      10.0,
+      12.0,
+      11.5,
+      12.0625
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    12,
+    14
+   ],
+   "to": [
+    14,
+    13,
+    14.25
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      11.5,
+      12.5,
+      12.0,
+      12.5625
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      11.0,
+      12.5,
+      11.5,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    11,
+    9
+   ],
+   "to": [
+    2,
+    13,
+    14
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.5,
+      10.5,
+      13.75,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      14.0,
+      10.5,
+      15.25,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      10.5,
+      6.5,
+      11.0,
+      7.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      11.0,
+      6.5,
+      11.5,
+      7.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    11,
+    9
+   ],
+   "to": [
+    16,
+    13,
+    14
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      14.0,
+      10.5,
+      15.25,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      11.0,
+      10.5,
+      12.25,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      11.5,
+      6.5,
+      12.0,
+      7.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      12.0,
+      6.5,
+      12.5,
+      7.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    11,
+    9
+   ],
+   "to": [
+    14,
+    12,
+    14
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0.0,
+      6.5,
+      3.0,
+      7.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    10.25,
+    7.5
+   ],
+   "to": [
+    14,
+    11,
+    8
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0.0,
+      12.0,
+      3.0,
+      12.125
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      3.0,
+      12.0,
+      6.0,
+      12.1875
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    12,
+    9
+   ],
+   "to": [
+    4,
+    15,
+    14
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      9.5,
+      8.0,
+      10.75,
+      8.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      12.5,
+      6.5,
+      12.75,
+      7.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      4.0,
+      9.0,
+      4.25,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      4.5,
+      9.0,
+      4.75,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    12,
+    9
+   ],
+   "to": [
+    11,
+    15,
+    14
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      14.5,
+      4.5,
+      16.0,
+      5.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      6.5,
+      8.0,
+      8.0,
+      8.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      6.5,
+      8.0,
+      8.0,
+      8.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    12,
+    9
+   ],
+   "to": [
+    13,
+    15,
+    14
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      11.0,
+      8.0,
+      12.25,
+      8.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      13.0,
+      6.5,
+      13.25,
+      7.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      4.5,
+      9.0,
+      4.75,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      4.0,
+      9.0,
+      4.25,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    15.25,
+    10
+   ],
+   "to": [
+    4,
+    16,
+    13
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      5.0,
+      12.5,
+      5.75,
+      12.6875
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      5.0,
+      9.0,
+      5.25,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      1.5,
+      13.0,
+      1.75,
+      13.1875
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      2.0,
+      13.0,
+      2.25,
+      13.1875
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    15.25,
+    10
+   ],
+   "to": [
+    11,
+    16,
+    13
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      8.0,
+      8.0,
+      9.5,
+      8.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      11.5,
+      12.0,
+      13.0,
+      12.1875
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      11.5,
+      12.0,
+      13.0,
+      12.1875
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    15.25,
+    10
+   ],
+   "to": [
+    13,
+    16,
+    13
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      6.0,
+      12.5,
+      6.75,
+      12.6875
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      5.5,
+      9.0,
+      5.75,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      2.0,
+      13.0,
+      2.25,
+      13.1875
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      1.5,
+      13.0,
+      1.75,
+      13.1875
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    15,
+    10
+   ],
+   "to": [
+    4,
+    15.25,
+    13
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      5.0,
+      12.6875,
+      5.75,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      1.5,
+      13.1875,
+      1.75,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      2.0,
+      13.1875,
+      2.25,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    15,
+    10
+   ],
+   "to": [
+    11,
+    15.25,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.5,
+      12.1875,
+      13.0,
+      12.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      11.5,
+      12.1875,
+      13.0,
+      12.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    15,
+    10
+   ],
+   "to": [
+    13,
+    15.25,
+    13
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      6.0,
+      12.6875,
+      6.75,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      2.0,
+      13.1875,
+      2.25,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      1.5,
+      13.1875,
+      1.75,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    12,
+    8.75
+   ],
+   "to": [
+    5,
+    15,
+    14.25
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      2.6875,
+      8.0,
+      4.0625,
+      8.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      4.6875,
+      8.0,
+      6.0625,
+      8.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      6.0,
+      9.0,
+      6.25,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      6.5,
+      9.0,
+      6.75,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    15,
+    8.75
+   ],
+   "to": [
+    5,
+    15.25,
+    9.75
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.6875,
+      12.6875,
+      12.9375,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      13.0625,
+      12.6875,
+      13.3125,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      13.5,
+      11.1875,
+      13.75,
+      11.4375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      2.5,
+      13.1875,
+      2.75,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    15,
+    13.25
+   ],
+   "to": [
+    5,
+    15.25,
+    14.25
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.0625,
+      12.6875,
+      13.3125,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      12.6875,
+      12.6875,
+      12.9375,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      13.5,
+      11.0625,
+      13.75,
+      11.3125
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      3.0,
+      13.1875,
+      3.25,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    15,
+    9.75
+   ],
+   "to": [
+    5,
+    16,
+    13.25
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.1875,
+      12.0,
+      14.0625,
+      12.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      13.1875,
+      12.0,
+      14.0625,
+      12.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      13.5,
+      6.6875,
+      13.75,
+      7.5625
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      3.5,
+      13.0,
+      3.75,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      2.5,
+      13.0,
+      2.75,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    11,
+    12,
+    8.75
+   ],
+   "to": [
+    12,
+    15,
+    14.25
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      2.6875,
+      8.0,
+      4.0625,
+      8.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      4.6875,
+      8.0,
+      6.0625,
+      8.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      7.0,
+      9.0,
+      7.25,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      6.5,
+      9.0,
+      6.75,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    11,
+    15,
+    8.75
+   ],
+   "to": [
+    12,
+    15.25,
+    9.75
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.6875,
+      12.6875,
+      12.9375,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      13.0625,
+      12.6875,
+      13.3125,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      14.0,
+      11.1875,
+      14.25,
+      11.4375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      3.0,
+      13.1875,
+      3.25,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    11,
+    15,
+    13.25
+   ],
+   "to": [
+    12,
+    15.25,
+    14.25
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.0625,
+      12.6875,
+      13.3125,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      12.6875,
+      12.6875,
+      12.9375,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      13.5,
+      11.0625,
+      13.75,
+      11.3125
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      2.5,
+      13.1875,
+      2.75,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    11,
+    15,
+    9.75
+   ],
+   "to": [
+    12,
+    16,
+    13.25
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.1875,
+      12.0,
+      14.0625,
+      12.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      13.1875,
+      12.0,
+      14.0625,
+      12.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      13.5,
+      6.6875,
+      13.75,
+      7.5625
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      2.5,
+      13.0,
+      2.75,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      3.5,
+      13.0,
+      3.75,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    10,
+    1
+   ],
+   "to": [
+    10,
+    12,
+    7
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      8.0,
+      10.5,
+      9.5,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      9.5,
+      10.5,
+      11.0,
+      11.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      15.0,
+      2.5,
+      16.0,
+      4.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      3.5,
+      4.5,
+      4.5,
+      6.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      15.0,
+      10.0,
+      16.0,
+      10.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      0.0,
+      11.0,
+      1.0,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    9,
+    1
+   ],
+   "to": [
+    10,
+    10,
+    5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      14.5,
+      12.0,
+      15.5,
+      12.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      0.0,
+      12.5,
+      1.0,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      15.0,
+      6.5,
+      16.0,
+      7.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      1.0,
+      12.5,
+      2.0,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      2.0,
+      12.5,
+      3.0,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    8,
+    2
+   ],
+   "to": [
+    9,
+    9,
+    4
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.5,
+      12.5,
+      14.0,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      14.0,
+      12.5,
+      14.5,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      12.0,
+      11.0,
+      12.5,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      13.5,
+      12.5,
+      14.0,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      13.5,
+      12.5,
+      14.0,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    9,
+    -3
+   ],
+   "to": [
+    9,
+    10,
+    1
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.0,
+      12.5,
+      4.0,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      4.0,
+      12.5,
+      5.0,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      0.0,
+      8.0,
+      0.5,
+      9.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      0.5,
+      8.0,
+      1.0,
+      9.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      14.5,
+      12.5,
+      15.0,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    10,
+    9,
+    6.25
+   ],
+   "to": [
+    11,
+    12,
+    7.0
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      7.5625,
+      9.0,
+      7.75,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      4.0,
+      13.0,
+      4.25,
+      13.1875
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      4.0,
+      13.0625,
+      4.25,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      8.0,
+      9.0,
+      8.25,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      8.5,
+      9.0,
+      8.75,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    9,
+    6.25
+   ],
+   "to": [
+    15,
+    12,
+    7.0
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      9.0,
+      9.0,
+      9.1875,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      4.0,
+      13.0,
+      4.25,
+      13.1875
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      4.0,
+      13.0625,
+      4.25,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      9.5,
+      9.0,
+      9.75,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    11,
+    8,
+    6.25
+   ],
+   "to": [
+    14,
+    13,
+    7.0
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      14.0625,
+      6.5,
+      14.25,
+      7.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      14.5,
+      6.5,
+      14.6875,
+      7.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      7.0,
+      12.5,
+      7.75,
+      12.6875
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      8.0,
+      12.5625,
+      8.75,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      4.5,
+      6.5,
+      5.25,
+      7.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      5.5,
+      6.5,
+      6.25,
+      7.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    11,
+    5,
+    6.5
+   ],
+   "to": [
+    14,
+    8,
+    8
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      15.625,
+      8.0,
+      16.0,
+      8.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      1.0,
+      9.0,
+      1.375,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      3.0,
+      11.0,
+      3.75,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      4.0,
+      11.125,
+      4.75,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      13.5,
+      8.0,
+      14.25,
+      8.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    11.5,
+    5.5,
+    6
+   ],
+   "to": [
+    12.5,
+    6.5,
+    6.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      14.5,
+      11.125,
+      14.625,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      15.125,
+      11.125,
+      15.25,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      15.125,
+      12.625,
+      15.375,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      15.625,
+      12.5,
+      15.875,
+      12.625
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      12.625,
+      11.125,
+      12.875,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    12.75,
+    6.5,
+    6.25
+   ],
+   "to": [
+    13.5,
+    7.25,
+    6.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.25,
+      8.75,
+      6.5,
+      9.5
+     ],
+     "texture": "#machine_lamp"
+    },
+    "east": {
+     "uv": [
+      9.5,
+      8.75,
+      9.75,
+      9.5
+     ],
+     "texture": "#machine_lamp"
+    },
+    "down": {
+     "uv": [
+      12.75,
+      9.5,
+      13.5,
+      9.75
+     ],
+     "texture": "#machine_lamp"
+    },
+    "up": {
+     "uv": [
+      12.75,
+      6.25,
+      13.5,
+      6.5
+     ],
+     "texture": "#machine_lamp"
+    },
+    "north": {
+     "uv": [
+      2.5,
+      8.75,
+      3.25,
+      9.5
+     ],
+     "texture": "#machine_lamp"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    4,
+    5
+   ],
+   "to": [
+    4,
+    10,
+    6
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      4.5,
+      4.5,
+      4.75,
+      6.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      5.0,
+      4.5,
+      5.25,
+      6.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      4.5,
+      13.0,
+      4.75,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      5.5,
+      4.5,
+      5.75,
+      6.0
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      6.0,
+      4.5,
+      6.25,
+      6.0
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    9,
+    6
+   ],
+   "to": [
+    4,
+    10,
+    8
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0.0,
+      13.0,
+      0.5,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      0.5,
+      13.0,
+      1.0,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      15.5,
+      11.0,
+      15.75,
+      11.5
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      0.0,
+      11.5,
+      0.25,
+      12.0
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    10,
+    4.5
+   ],
+   "to": [
+    4.5,
+    11,
+    6.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      9.125,
+      12.5,
+      9.625,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      9.125,
+      12.5,
+      9.625,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      14.625,
+      8.125,
+      15.125,
+      8.625
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      0.125,
+      9.125,
+      0.625,
+      9.625
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      9.125,
+      12.5,
+      9.625,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      10.125,
+      12.5,
+      10.625,
+      12.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    12.375,
+    10.375,
+    5.8
+   ],
+   "to": [
+    12.625,
+    12,
+    5.95
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      5.8,
+      4,
+      5.95,
+      5.625
+     ],
+     "texture": "#wax"
+    },
+    "east": {
+     "uv": [
+      10.05,
+      4,
+      10.2,
+      5.625
+     ],
+     "texture": "#wax"
+    },
+    "down": {
+     "uv": [
+      12.375,
+      10.05,
+      12.625,
+      10.2
+     ],
+     "texture": "#wax"
+    },
+    "up": {
+     "uv": [
+      12.375,
+      5.8,
+      12.625,
+      5.95
+     ],
+     "texture": "#wax"
+    },
+    "north": {
+     "uv": [
+      3.375,
+      4,
+      3.625,
+      5.625
+     ],
+     "texture": "#wax"
+    },
+    "south": {
+     "uv": [
+      12.375,
+      4,
+      12.625,
+      5.625
+     ],
+     "texture": "#wax"
+    }
+   }
+  },
+  {
+   "from": [
+    7.5,
+    12,
+    3
+   ],
+   "to": [
+    8.5,
+    14.5,
+    4
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      10.0,
+      9.125,
+      10.25,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      10.0,
+      9.125,
+      10.25,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      1.125,
+      13.0,
+      1.375,
+      13.25
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      1.625,
+      9.125,
+      1.875,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      1.625,
+      9.125,
+      1.875,
+      9.75
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    14.5,
+    2.5
+   ],
+   "to": [
+    9,
+    16,
+    4.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      5.125,
+      11.0,
+      5.625,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "east": {
+     "uv": [
+      6.125,
+      11.0,
+      6.625,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "down": {
+     "uv": [
+      2.0,
+      9.125,
+      2.5,
+      9.625
+     ],
+     "texture": "#coffee_machine"
+    },
+    "up": {
+     "uv": [
+      2.5,
+      9.125,
+      3.0,
+      9.625
+     ],
+     "texture": "#coffee_machine"
+    },
+    "north": {
+     "uv": [
+      13.0,
+      11.0,
+      13.5,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    },
+    "south": {
+     "uv": [
+      13.0,
+      11.0,
+      13.5,
+      11.375
+     ],
+     "texture": "#coffee_machine"
+    }
+   }
+  }
+ ]
+}

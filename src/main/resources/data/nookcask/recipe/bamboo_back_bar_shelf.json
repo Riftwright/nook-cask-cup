@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:back_bar_shelf",
+  "key": {
+    "S": "minecraft:bamboo_slab",
+    "P": "minecraft:bamboo_planks",
+    "N": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "SSS",
+    "PPP",
+    "SNS"
+  ],
+  "result": {
+    "id": "nookcask:bamboo_back_bar_shelf",
+    "count": 2
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "nookcask:block/template_bar_counter_outer_left_r",
+  "textures": {
+    "planks": "minecraft:block/warped_planks",
+    "top": "minecraft:block/stripped_warped_stem",
+    "front": "nookcask:block/bar/warped_front",
+    "brass": "nookworks:block/trading_counter_brass",
+    "particle": "minecraft:block/warped_planks"
+  }
+}

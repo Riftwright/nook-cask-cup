@@ -1,0 +1,77 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "crusher_destemmer": "nookcask:block/machine/crusher_destemmer",
+  "particle": "nookcask:block/kit/iron"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    15,
+    2
+   ],
+   "to": [
+    14,
+    16,
+    14
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      10.5,
+      8.0,
+      12.0,
+      8.25
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "east": {
+     "uv": [
+      10.5,
+      8.0,
+      12.0,
+      8.25
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "down": {
+     "uv": [
+      5.0,
+      0.0,
+      6.5,
+      3.0
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "up": {
+     "uv": [
+      6.5,
+      0.0,
+      8.0,
+      3.0
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "north": {
+     "uv": [
+      10.5,
+      8.0,
+      12.0,
+      8.25
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "south": {
+     "uv": [
+      10.5,
+      8.0,
+      12.0,
+      8.25
+     ],
+     "texture": "#crusher_destemmer"
+    }
+   }
+  }
+ ]
+}

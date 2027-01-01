@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:stemware_rack",
+  "key": {
+    "S": "minecraft:birch_slab",
+    "N": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "SSS",
+    "NNN"
+  ],
+  "result": {
+    "id": "nookcask:birch_stemware_rack",
+    "count": 2
+  }
+}

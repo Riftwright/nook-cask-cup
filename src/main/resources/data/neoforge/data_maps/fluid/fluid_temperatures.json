@@ -1,0 +1,19 @@
+{
+  "values": {
+    "nookcask:black_tea": {
+      "temperature": 350
+    },
+    "nookcask:coffee": {
+      "temperature": 350
+    },
+    "nookcask:hot_cocoa": {
+      "temperature": 350
+    },
+    "nookcask:wort": {
+      "temperature": 350
+    },
+    "nookcask:hopped_wort": {
+      "temperature": 350
+    }
+  }
+}

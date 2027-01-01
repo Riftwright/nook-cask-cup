@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_table",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "nookworks:sifting_fine/minecraft/rooted_dirt"
+  },
+  "table": "nookcask:sifting_fine/rooted_dirt"
+}

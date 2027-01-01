@@ -1,0 +1,9 @@
+{
+  "parent": "nookcask:block/template_back_bar_shelf",
+  "textures": {
+    "planks": "minecraft:block/crimson_planks",
+    "post": "minecraft:block/stripped_crimson_stem",
+    "brass": "nookworks:block/trading_counter_brass",
+    "particle": "minecraft:block/crimson_planks"
+  }
+}

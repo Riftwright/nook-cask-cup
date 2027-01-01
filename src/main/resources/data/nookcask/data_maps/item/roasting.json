@@ -1,0 +1,12 @@
+{
+  "values": {
+    "nookcask:green_coffee_beans": {
+      "result": "nookcask:roasted_coffee_beans",
+      "turns": 6
+    },
+    "minecraft:cocoa_beans": {
+      "result": "nookcask:roasted_cocoa_beans",
+      "turns": 4
+    }
+  }
+}

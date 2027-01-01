@@ -1,0 +1,10 @@
+{
+  "parent": "nookcask:block/template_bar_counter_outer_left",
+  "textures": {
+    "planks": "minecraft:block/mangrove_planks",
+    "top": "minecraft:block/stripped_mangrove_log",
+    "front": "nookcask:block/bar/mangrove_front",
+    "brass": "nookworks:block/trading_counter_brass",
+    "particle": "minecraft:block/mangrove_planks"
+  }
+}

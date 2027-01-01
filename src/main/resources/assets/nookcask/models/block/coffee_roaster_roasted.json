@@ -1,0 +1,186 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "roasted_beans": "nookcask:block/roasted_beans",
+  "particle": "nookcask:block/roasted_beans"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    2,
+    1
+   ],
+   "to": [
+    13,
+    2.5,
+    3
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      1,
+      13.5,
+      3,
+      14.0
+     ],
+     "texture": "#roasted_beans"
+    },
+    "east": {
+     "uv": [
+      13,
+      13.5,
+      15,
+      14.0
+     ],
+     "texture": "#roasted_beans"
+    },
+    "up": {
+     "uv": [
+      3,
+      1,
+      13,
+      3
+     ],
+     "texture": "#roasted_beans"
+    },
+    "north": {
+     "uv": [
+      3,
+      13.5,
+      13,
+      14.0
+     ],
+     "texture": "#roasted_beans"
+    },
+    "south": {
+     "uv": [
+      3,
+      13.5,
+      13,
+      14.0
+     ],
+     "texture": "#roasted_beans"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    2.5,
+    1.25
+   ],
+   "to": [
+    8,
+    2.875,
+    2.75
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      1.25,
+      13.125,
+      2.75,
+      13.5
+     ],
+     "texture": "#roasted_beans"
+    },
+    "east": {
+     "uv": [
+      13.25,
+      13.125,
+      14.75,
+      13.5
+     ],
+     "texture": "#roasted_beans"
+    },
+    "up": {
+     "uv": [
+      4,
+      1.25,
+      8,
+      2.75
+     ],
+     "texture": "#roasted_beans"
+    },
+    "north": {
+     "uv": [
+      8,
+      13.125,
+      12,
+      13.5
+     ],
+     "texture": "#roasted_beans"
+    },
+    "south": {
+     "uv": [
+      4,
+      13.125,
+      8,
+      13.5
+     ],
+     "texture": "#roasted_beans"
+    }
+   }
+  },
+  {
+   "from": [
+    9,
+    2.5,
+    1.5
+   ],
+   "to": [
+    12,
+    2.75,
+    3
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      1.5,
+      13.25,
+      3.0,
+      13.5
+     ],
+     "texture": "#roasted_beans"
+    },
+    "east": {
+     "uv": [
+      13,
+      13.25,
+      14.5,
+      13.5
+     ],
+     "texture": "#roasted_beans"
+    },
+    "up": {
+     "uv": [
+      9,
+      1.5,
+      12,
+      3.0
+     ],
+     "texture": "#roasted_beans"
+    },
+    "north": {
+     "uv": [
+      4,
+      13.25,
+      7,
+      13.5
+     ],
+     "texture": "#roasted_beans"
+    },
+    "south": {
+     "uv": [
+      9,
+      13.25,
+      12,
+      13.5
+     ],
+     "texture": "#roasted_beans"
+    }
+   }
+  }
+ ]
+}

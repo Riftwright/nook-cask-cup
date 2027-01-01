@@ -1,0 +1,86 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "liquid": "nookcask:block/kit/drink",
+    "top": "nookcask:block/kit/drink_top",
+    "particle": "nookcask:block/kit/drink"
+  },
+  "elements": [
+    {
+      "from": [
+        5.25,
+        1,
+        5.25
+      ],
+      "to": [
+        6.75,
+        2.25,
+        6.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#liquid",
+          "tintindex": 1
+        },
+        "south": {
+          "texture": "#liquid",
+          "tintindex": 1
+        },
+        "east": {
+          "texture": "#liquid",
+          "tintindex": 1
+        },
+        "west": {
+          "texture": "#liquid",
+          "tintindex": 1
+        },
+        "down": {
+          "texture": "#liquid",
+          "tintindex": 1
+        }
+      },
+      "shade_direction_override": "up"
+    },
+    {
+      "from": [
+        5.25,
+        2.25,
+        5.25
+      ],
+      "to": [
+        6.75,
+        2.75,
+        6.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#liquid",
+          "tintindex": 5
+        },
+        "south": {
+          "texture": "#liquid",
+          "tintindex": 5
+        },
+        "east": {
+          "texture": "#liquid",
+          "tintindex": 5
+        },
+        "west": {
+          "texture": "#liquid",
+          "tintindex": 5
+        },
+        "up": {
+          "texture": "#top",
+          "uv": [
+            0.75,
+            0.75,
+            2.25,
+            2.25
+          ],
+          "tintindex": 5
+        }
+      },
+      "shade_direction_override": "up"
+    }
+  ]
+}

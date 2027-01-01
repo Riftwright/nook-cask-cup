@@ -1,0 +1,1088 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:has_component",
+    "component": "nookworks:poured",
+    "on_false": {
+      "type": "minecraft:select",
+      "property": "minecraft:display_context",
+      "cases": [
+        {
+          "when": [
+            "firstperson_lefthand",
+            "firstperson_righthand",
+            "thirdperson_lefthand",
+            "thirdperson_righthand"
+          ],
+          "model": {
+            "type": "minecraft:condition",
+            "property": "nookcask:off_its_saucer",
+            "on_true": {
+              "type": "minecraft:model",
+              "model": "nookcask:block/tea_cup_held"
+            },
+            "on_false": {
+              "type": "minecraft:model",
+              "model": "nookcask:block/tea_cup_1"
+            }
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "nookcask:block/tea_cup_1"
+      }
+    },
+    "on_true": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "nookworks:poured",
+      "cases": [
+        {
+          "when": "minecraft:water",
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:select",
+                "property": "minecraft:display_context",
+                "cases": [
+                  {
+                    "when": [
+                      "firstperson_lefthand",
+                      "firstperson_righthand",
+                      "thirdperson_lefthand",
+                      "thirdperson_righthand"
+                    ],
+                    "model": {
+                      "type": "minecraft:condition",
+                      "property": "nookcask:off_its_saucer",
+                      "on_true": {
+                        "type": "minecraft:model",
+                        "model": "nookcask:block/tea_cup_held"
+                      },
+                      "on_false": {
+                        "type": "minecraft:model",
+                        "model": "nookcask:block/tea_cup_1"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_1"
+                }
+              },
+              {
+                "type": "minecraft:range_dispatch",
+                "property": "minecraft:use_duration",
+                "entries": [
+                  {
+                    "threshold": 8.0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "nookcask:block/tea_cup_water_1_0",
+                      "tints": [
+                        {
+                          "type": "nookworks:poured"
+                        }
+                      ],
+                      "transformation": {
+                        "translation": [
+                          0,
+                          0.00568,
+                          0
+                        ],
+                        "left_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          0.9091,
+                          1
+                        ],
+                        "right_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "threshold": 10.0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "nookcask:block/tea_cup_water_1_0",
+                      "tints": [
+                        {
+                          "type": "nookworks:poured"
+                        }
+                      ],
+                      "transformation": {
+                        "translation": [
+                          0,
+                          0.01136,
+                          0
+                        ],
+                        "left_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          0.8182,
+                          1
+                        ],
+                        "right_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "threshold": 12.0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "nookcask:block/tea_cup_water_1_0",
+                      "tints": [
+                        {
+                          "type": "nookworks:poured"
+                        }
+                      ],
+                      "transformation": {
+                        "translation": [
+                          0,
+                          0.01705,
+                          0
+                        ],
+                        "left_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          0.7273,
+                          1
+                        ],
+                        "right_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "threshold": 14.0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "nookcask:block/tea_cup_water_1_0",
+                      "tints": [
+                        {
+                          "type": "nookworks:poured"
+                        }
+                      ],
+                      "transformation": {
+                        "translation": [
+                          0,
+                          0.02273,
+                          0
+                        ],
+                        "left_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          0.6364,
+                          1
+                        ],
+                        "right_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "threshold": 16.0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "nookcask:block/tea_cup_water_1_0",
+                      "tints": [
+                        {
+                          "type": "nookworks:poured"
+                        }
+                      ],
+                      "transformation": {
+                        "translation": [
+                          0,
+                          0.02841,
+                          0
+                        ],
+                        "left_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          0.5455,
+                          1
+                        ],
+                        "right_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "threshold": 18.0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "nookcask:block/tea_cup_water_1_0",
+                      "tints": [
+                        {
+                          "type": "nookworks:poured"
+                        }
+                      ],
+                      "transformation": {
+                        "translation": [
+                          0,
+                          0.03409,
+                          0
+                        ],
+                        "left_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          0.4545,
+                          1
+                        ],
+                        "right_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "threshold": 20.0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "nookcask:block/tea_cup_water_1_0",
+                      "tints": [
+                        {
+                          "type": "nookworks:poured"
+                        }
+                      ],
+                      "transformation": {
+                        "translation": [
+                          0,
+                          0.03977,
+                          0
+                        ],
+                        "left_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          0.3636,
+                          1
+                        ],
+                        "right_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "threshold": 22.0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "nookcask:block/tea_cup_water_1_0",
+                      "tints": [
+                        {
+                          "type": "nookworks:poured"
+                        }
+                      ],
+                      "transformation": {
+                        "translation": [
+                          0,
+                          0.04545,
+                          0
+                        ],
+                        "left_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          0.2727,
+                          1
+                        ],
+                        "right_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "threshold": 24.0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "nookcask:block/tea_cup_water_1_0",
+                      "tints": [
+                        {
+                          "type": "nookworks:poured"
+                        }
+                      ],
+                      "transformation": {
+                        "translation": [
+                          0,
+                          0.05114,
+                          0
+                        ],
+                        "left_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          0.1818,
+                          1
+                        ],
+                        "right_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "threshold": 26.0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "nookcask:block/tea_cup_water_1_0",
+                      "tints": [
+                        {
+                          "type": "nookworks:poured"
+                        }
+                      ],
+                      "transformation": {
+                        "translation": [
+                          0,
+                          0.05682,
+                          0
+                        ],
+                        "left_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          0.0909,
+                          1
+                        ],
+                        "right_rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "threshold": 28,
+                    "model": {
+                      "type": "minecraft:empty"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_water_1_0",
+                  "tints": [
+                    {
+                      "type": "nookworks:poured"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:composite",
+        "models": [
+          {
+            "type": "minecraft:select",
+            "property": "minecraft:display_context",
+            "cases": [
+              {
+                "when": [
+                  "firstperson_lefthand",
+                  "firstperson_righthand",
+                  "thirdperson_lefthand",
+                  "thirdperson_righthand"
+                ],
+                "model": {
+                  "type": "minecraft:condition",
+                  "property": "nookcask:off_its_saucer",
+                  "on_true": {
+                    "type": "minecraft:model",
+                    "model": "nookcask:block/tea_cup_held"
+                  },
+                  "on_false": {
+                    "type": "minecraft:model",
+                    "model": "nookcask:block/tea_cup_1"
+                  }
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "nookcask:block/tea_cup_1"
+            }
+          },
+          {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:use_duration",
+            "entries": [
+              {
+                "threshold": 8.0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_liquid_1_0",
+                  "tints": [
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookworks:poured"
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookcask:head"
+                    }
+                  ],
+                  "transformation": {
+                    "translation": [
+                      0,
+                      0.00568,
+                      0
+                    ],
+                    "left_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      0.9091,
+                      1
+                    ],
+                    "right_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              },
+              {
+                "threshold": 10.0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_liquid_1_0",
+                  "tints": [
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookworks:poured"
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookcask:head"
+                    }
+                  ],
+                  "transformation": {
+                    "translation": [
+                      0,
+                      0.01136,
+                      0
+                    ],
+                    "left_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      0.8182,
+                      1
+                    ],
+                    "right_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              },
+              {
+                "threshold": 12.0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_liquid_1_0",
+                  "tints": [
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookworks:poured"
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookcask:head"
+                    }
+                  ],
+                  "transformation": {
+                    "translation": [
+                      0,
+                      0.01705,
+                      0
+                    ],
+                    "left_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      0.7273,
+                      1
+                    ],
+                    "right_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              },
+              {
+                "threshold": 14.0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_liquid_1_0",
+                  "tints": [
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookworks:poured"
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookcask:head"
+                    }
+                  ],
+                  "transformation": {
+                    "translation": [
+                      0,
+                      0.02273,
+                      0
+                    ],
+                    "left_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      0.6364,
+                      1
+                    ],
+                    "right_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              },
+              {
+                "threshold": 16.0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_liquid_1_0",
+                  "tints": [
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookworks:poured"
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookcask:head"
+                    }
+                  ],
+                  "transformation": {
+                    "translation": [
+                      0,
+                      0.02841,
+                      0
+                    ],
+                    "left_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      0.5455,
+                      1
+                    ],
+                    "right_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              },
+              {
+                "threshold": 18.0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_liquid_1_0",
+                  "tints": [
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookworks:poured"
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookcask:head"
+                    }
+                  ],
+                  "transformation": {
+                    "translation": [
+                      0,
+                      0.03409,
+                      0
+                    ],
+                    "left_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      0.4545,
+                      1
+                    ],
+                    "right_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              },
+              {
+                "threshold": 20.0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_liquid_1_0",
+                  "tints": [
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookworks:poured"
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookcask:head"
+                    }
+                  ],
+                  "transformation": {
+                    "translation": [
+                      0,
+                      0.03977,
+                      0
+                    ],
+                    "left_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      0.3636,
+                      1
+                    ],
+                    "right_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              },
+              {
+                "threshold": 22.0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_liquid_1_0",
+                  "tints": [
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookworks:poured"
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookcask:head"
+                    }
+                  ],
+                  "transformation": {
+                    "translation": [
+                      0,
+                      0.04545,
+                      0
+                    ],
+                    "left_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      0.2727,
+                      1
+                    ],
+                    "right_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              },
+              {
+                "threshold": 24.0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_liquid_1_0",
+                  "tints": [
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookworks:poured"
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookcask:head"
+                    }
+                  ],
+                  "transformation": {
+                    "translation": [
+                      0,
+                      0.05114,
+                      0
+                    ],
+                    "left_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      0.1818,
+                      1
+                    ],
+                    "right_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              },
+              {
+                "threshold": 26.0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "nookcask:block/tea_cup_liquid_1_0",
+                  "tints": [
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookworks:poured"
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "minecraft:constant",
+                      "value": -1
+                    },
+                    {
+                      "type": "nookcask:head"
+                    }
+                  ],
+                  "transformation": {
+                    "translation": [
+                      0,
+                      0.05682,
+                      0
+                    ],
+                    "left_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      0.0909,
+                      1
+                    ],
+                    "right_rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              },
+              {
+                "threshold": 28,
+                "model": {
+                  "type": "minecraft:empty"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "nookcask:block/tea_cup_liquid_1_0",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": -1
+                },
+                {
+                  "type": "nookworks:poured"
+                },
+                {
+                  "type": "minecraft:constant",
+                  "value": -1
+                },
+                {
+                  "type": "minecraft:constant",
+                  "value": -1
+                },
+                {
+                  "type": "minecraft:constant",
+                  "value": -1
+                },
+                {
+                  "type": "nookcask:head"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

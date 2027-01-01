@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 964
+        },
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:cabernet_sauvignon_cutting",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:merlot_cutting",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:chardonnay_cutting",
+          "weight": 12
+        }
+      ]
+    }
+  ],
+  "random_sequence": "nookcask:sifting/coarse_dirt"
+}

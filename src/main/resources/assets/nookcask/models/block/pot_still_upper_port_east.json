@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "pot_still": "nookcask:block/machine/pot_still",
+  "particle": "nookcask:block/kit/brass"
+ },
+ "elements": [
+  {
+   "from": [
+    14.97,
+    4.03,
+    4.03
+   ],
+   "to": [
+    16,
+    11.97,
+    11.97
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      7.5075,
+      4.0075,
+      9.4925,
+      5.9925
+     ],
+     "texture": "#pot_still"
+    },
+    "down": {
+     "uv": [
+      13.7425,
+      4.0075,
+      14.0,
+      5.9925
+     ],
+     "texture": "#pot_still"
+    },
+    "up": {
+     "uv": [
+      14.2425,
+      4.0075,
+      14.5,
+      5.9925
+     ],
+     "texture": "#pot_still"
+    },
+    "north": {
+     "uv": [
+      15.0,
+      0.0075,
+      15.2575,
+      1.9925
+     ],
+     "texture": "#pot_still"
+    },
+    "south": {
+     "uv": [
+      15.7425,
+      0.0075,
+      16.0,
+      1.9925
+     ],
+     "texture": "#pot_still"
+    }
+   }
+  }
+ ]
+}

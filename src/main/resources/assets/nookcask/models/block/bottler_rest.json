@@ -1,0 +1,145 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "bottler": "nookcask:block/machine/bottler",
+  "particle": "nookcask:block/kit/casing"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    0,
+    3
+   ],
+   "to": [
+    10,
+    0.5,
+    13
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      5.5,
+      12.625,
+      8.0,
+      12.75
+     ],
+     "texture": "#bottler"
+    },
+    "east": {
+     "uv": [
+      5.5,
+      12.625,
+      8.0,
+      12.75
+     ],
+     "texture": "#bottler"
+    },
+    "down": {
+     "uv": [
+      10.5,
+      0.0,
+      11.5,
+      2.5
+     ],
+     "texture": "#bottler"
+    },
+    "up": {
+     "uv": [
+      11.5,
+      0.0,
+      12.5,
+      2.5
+     ],
+     "texture": "#bottler"
+    },
+    "north": {
+     "uv": [
+      6.0,
+      13.625,
+      7.0,
+      13.75
+     ],
+     "texture": "#bottler"
+    },
+    "south": {
+     "uv": [
+      6.0,
+      13.625,
+      7.0,
+      13.75
+     ],
+     "texture": "#bottler"
+    }
+   }
+  },
+  {
+   "from": [
+    4.5,
+    0.5,
+    5
+   ],
+   "to": [
+    11.5,
+    1,
+    11
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.5,
+      13.0,
+      15.0,
+      13.125
+     ],
+     "texture": "#bottler"
+    },
+    "east": {
+     "uv": [
+      13.5,
+      13.0,
+      15.0,
+      13.125
+     ],
+     "texture": "#bottler"
+    },
+    "down": {
+     "uv": [
+      12.125,
+      3.0,
+      13.875,
+      4.5
+     ],
+     "texture": "#bottler"
+    },
+    "up": {
+     "uv": [
+      14.125,
+      3.0,
+      15.875,
+      4.5
+     ],
+     "texture": "#bottler"
+    },
+    "north": {
+     "uv": [
+      4.125,
+      13.0,
+      5.875,
+      13.125
+     ],
+     "texture": "#bottler"
+    },
+    "south": {
+     "uv": [
+      4.125,
+      13.0,
+      5.875,
+      13.125
+     ],
+     "texture": "#bottler"
+    }
+   }
+  }
+ ]
+}

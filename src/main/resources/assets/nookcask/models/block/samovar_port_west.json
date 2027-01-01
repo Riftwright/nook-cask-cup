@@ -1,0 +1,127 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "samovar": "nookcask:block/machine/samovar",
+  "particle": "nookcask:block/kit/bronze"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    4.03,
+    4.03
+   ],
+   "to": [
+    1.03,
+    11.97,
+    11.97
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0.0075,
+      2.5075,
+      1.9925,
+      4.4925
+     ],
+     "texture": "#samovar"
+    },
+    "down": {
+     "uv": [
+      3.5,
+      2.5075,
+      3.7575,
+      4.4925
+     ],
+     "texture": "#samovar"
+    },
+    "up": {
+     "uv": [
+      4.0,
+      2.5075,
+      4.2575,
+      4.4925
+     ],
+     "texture": "#samovar"
+    },
+    "north": {
+     "uv": [
+      3.2425,
+      2.5075,
+      3.5,
+      4.4925
+     ],
+     "texture": "#samovar"
+    },
+    "south": {
+     "uv": [
+      2.5,
+      2.5075,
+      2.7575,
+      4.4925
+     ],
+     "texture": "#samovar"
+    }
+   }
+  },
+  {
+   "from": [
+    1.03,
+    6.03,
+    6.03
+   ],
+   "to": [
+    4.03,
+    9.97,
+    9.97
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0.0075,
+      6.0075,
+      0.9925,
+      6.9925
+     ],
+     "texture": "#samovar"
+    },
+    "down": {
+     "uv": [
+      5.0075,
+      6.0075,
+      5.7575,
+      6.9925
+     ],
+     "texture": "#samovar"
+    },
+    "up": {
+     "uv": [
+      6.0075,
+      6.0075,
+      6.7575,
+      6.9925
+     ],
+     "texture": "#samovar"
+    },
+    "north": {
+     "uv": [
+      4.2425,
+      6.0075,
+      4.9925,
+      6.9925
+     ],
+     "texture": "#samovar"
+    },
+    "south": {
+     "uv": [
+      3.0075,
+      6.0075,
+      3.7575,
+      6.9925
+     ],
+     "texture": "#samovar"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "crusher_destemmer": "nookcask:block/machine/crusher_destemmer",
+  "particle": "nookcask:block/kit/iron"
+ },
+ "elements": [
+  {
+   "from": [
+    4.03,
+    0,
+    4.03
+   ],
+   "to": [
+    11.97,
+    1.03,
+    11.97
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.0038,
+      7.2425,
+      6.9962,
+      7.5
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "east": {
+     "uv": [
+      6.0038,
+      7.2425,
+      6.9962,
+      7.5
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "up": {
+     "uv": [
+      14.5038,
+      0.0075,
+      15.4962,
+      1.9925
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "north": {
+     "uv": [
+      6.0038,
+      7.2425,
+      6.9962,
+      7.5
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "south": {
+     "uv": [
+      6.0038,
+      7.2425,
+      6.9962,
+      7.5
+     ],
+     "texture": "#crusher_destemmer"
+    }
+   }
+  },
+  {
+   "from": [
+    5.03,
+    1.03,
+    5.03
+   ],
+   "to": [
+    10.97,
+    5.03,
+    10.97
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.5038,
+      3.7425,
+      4.2462,
+      4.7425
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "east": {
+     "uv": [
+      3.5038,
+      3.7425,
+      4.2462,
+      4.7425
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "up": {
+     "uv": [
+      1.2538,
+      3.5075,
+      1.9963,
+      4.9925
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "north": {
+     "uv": [
+      3.5038,
+      3.7425,
+      4.2462,
+      4.7425
+     ],
+     "texture": "#crusher_destemmer"
+    },
+    "south": {
+     "uv": [
+      3.5038,
+      3.7425,
+      4.2462,
+      4.7425
+     ],
+     "texture": "#crusher_destemmer"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:bar_counter",
+  "key": {
+    "S": "minecraft:birch_slab",
+    "P": "minecraft:birch_planks",
+    "N": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "SSS",
+    "PPP",
+    "PNP"
+  ],
+  "result": {
+    "id": "nookcask:birch_bar_counter",
+    "count": 3
+  }
+}

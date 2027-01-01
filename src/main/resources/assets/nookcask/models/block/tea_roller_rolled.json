@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "tea_leaves_1": "nookcask:block/tea_leaves_1",
+  "particle": "nookcask:block/tea_leaves_1"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    8.25,
+    3
+   ],
+   "to": [
+    13,
+    9,
+    13
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3,
+      7,
+      13,
+      7.75
+     ],
+     "texture": "#tea_leaves_1"
+    },
+    "east": {
+     "uv": [
+      3,
+      7,
+      13,
+      7.75
+     ],
+     "texture": "#tea_leaves_1"
+    },
+    "up": {
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ],
+     "texture": "#tea_leaves_1"
+    },
+    "north": {
+     "uv": [
+      3,
+      7,
+      13,
+      7.75
+     ],
+     "texture": "#tea_leaves_1"
+    },
+    "south": {
+     "uv": [
+      3,
+      7,
+      13,
+      7.75
+     ],
+     "texture": "#tea_leaves_1"
+    }
+   }
+  }
+ ]
+}

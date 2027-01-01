@@ -1,0 +1,127 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "pot_still": "nookcask:block/machine/pot_still",
+  "particle": "nookcask:block/kit/brass"
+ },
+ "elements": [
+  {
+   "from": [
+    4.03,
+    4.03,
+    0
+   ],
+   "to": [
+    11.97,
+    11.97,
+    1.03
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      15.0,
+      0.0075,
+      15.2575,
+      1.9925
+     ],
+     "texture": "#pot_still"
+    },
+    "east": {
+     "uv": [
+      15.7425,
+      0.0075,
+      16.0,
+      1.9925
+     ],
+     "texture": "#pot_still"
+    },
+    "down": {
+     "uv": [
+      8.0075,
+      12.7425,
+      9.9925,
+      13.0
+     ],
+     "texture": "#pot_still"
+    },
+    "up": {
+     "uv": [
+      14.0075,
+      12.5,
+      15.9925,
+      12.7575
+     ],
+     "texture": "#pot_still"
+    },
+    "south": {
+     "uv": [
+      9.5075,
+      4.0075,
+      11.4925,
+      5.9925
+     ],
+     "texture": "#pot_still"
+    }
+   }
+  },
+  {
+   "from": [
+    6.03,
+    6.03,
+    1.03
+   ],
+   "to": [
+    9.97,
+    9.97,
+    6.03
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.0075,
+      10.5075,
+      4.2575,
+      11.4925
+     ],
+     "texture": "#pot_still"
+    },
+    "east": {
+     "uv": [
+      4.7425,
+      10.5075,
+      5.9925,
+      11.4925
+     ],
+     "texture": "#pot_still"
+    },
+    "down": {
+     "uv": [
+      8.0075,
+      7.2425,
+      8.9925,
+      8.4925
+     ],
+     "texture": "#pot_still"
+    },
+    "up": {
+     "uv": [
+      9.0075,
+      7.0075,
+      9.9925,
+      8.2575
+     ],
+     "texture": "#pot_still"
+    },
+    "south": {
+     "uv": [
+      0.0075,
+      11.5075,
+      0.9925,
+      12.4925
+     ],
+     "texture": "#pot_still"
+    }
+   }
+  }
+ ]
+}

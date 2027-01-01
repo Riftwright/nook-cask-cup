@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#c:drinks/wine",
+    "#c:drinks/beer",
+    "#c:drinks/whisky",
+    "#c:drinks/vodka",
+    "#c:drinks/tea",
+    "#c:drinks/coffee",
+    "#c:drinks/hot_cocoa",
+    "#c:drinks/milk"
+  ]
+}

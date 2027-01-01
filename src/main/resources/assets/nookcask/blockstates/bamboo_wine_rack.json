@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,left=false,right=false": {
+      "model": "nookcask:block/bamboo_wine_rack"
+    },
+    "facing=east,left=false,right=false": {
+      "model": "nookcask:block/bamboo_wine_rack",
+      "y": 90
+    },
+    "facing=south,left=false,right=false": {
+      "model": "nookcask:block/bamboo_wine_rack",
+      "y": 180
+    },
+    "facing=west,left=false,right=false": {
+      "model": "nookcask:block/bamboo_wine_rack",
+      "y": 270
+    },
+    "facing=north,left=false,right=true": {
+      "model": "nookcask:block/bamboo_wine_rack_r"
+    },
+    "facing=east,left=false,right=true": {
+      "model": "nookcask:block/bamboo_wine_rack_r",
+      "y": 90
+    },
+    "facing=south,left=false,right=true": {
+      "model": "nookcask:block/bamboo_wine_rack_r",
+      "y": 180
+    },
+    "facing=west,left=false,right=true": {
+      "model": "nookcask:block/bamboo_wine_rack_r",
+      "y": 270
+    },
+    "facing=north,left=true,right=false": {
+      "model": "nookcask:block/bamboo_wine_rack_l"
+    },
+    "facing=east,left=true,right=false": {
+      "model": "nookcask:block/bamboo_wine_rack_l",
+      "y": 90
+    },
+    "facing=south,left=true,right=false": {
+      "model": "nookcask:block/bamboo_wine_rack_l",
+      "y": 180
+    },
+    "facing=west,left=true,right=false": {
+      "model": "nookcask:block/bamboo_wine_rack_l",
+      "y": 270
+    },
+    "facing=north,left=true,right=true": {
+      "model": "nookcask:block/bamboo_wine_rack_l_r"
+    },
+    "facing=east,left=true,right=true": {
+      "model": "nookcask:block/bamboo_wine_rack_l_r",
+      "y": 90
+    },
+    "facing=south,left=true,right=true": {
+      "model": "nookcask:block/bamboo_wine_rack_l_r",
+      "y": 180
+    },
+    "facing=west,left=true,right=true": {
+      "model": "nookcask:block/bamboo_wine_rack_l_r",
+      "y": 270
+    }
+  }
+}

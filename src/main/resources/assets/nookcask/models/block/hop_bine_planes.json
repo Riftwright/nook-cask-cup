@@ -1,0 +1,141 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "#bine"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        -1,
+        5
+      ],
+      "to": [
+        16,
+        15,
+        5
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#bine"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bine"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        -1,
+        11
+      ],
+      "to": [
+        16,
+        15,
+        11
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#bine"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bine"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        -1,
+        0
+      ],
+      "to": [
+        5,
+        15,
+        16
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bine"
+        },
+        "east": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#bine"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        -1,
+        0
+      ],
+      "to": [
+        11,
+        15,
+        16
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bine"
+        },
+        "east": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#bine"
+        }
+      }
+    }
+  ]
+}

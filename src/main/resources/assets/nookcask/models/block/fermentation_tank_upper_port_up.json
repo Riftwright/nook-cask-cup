@@ -1,0 +1,127 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "fermentation_tank": "nookcask:block/machine/fermentation_tank",
+  "particle": "nookcask:block/kit/bronze"
+ },
+ "elements": [
+  {
+   "from": [
+    4.03,
+    14.97,
+    4.03
+   ],
+   "to": [
+    11.97,
+    16,
+    11.97
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      9.5038,
+      9.0,
+      10.4962,
+      9.2575
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "east": {
+     "uv": [
+      9.5038,
+      9.0,
+      10.4962,
+      9.2575
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "down": {
+     "uv": [
+      1.0038,
+      3.0075,
+      1.9963,
+      4.9925
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "north": {
+     "uv": [
+      9.5038,
+      9.0,
+      10.4962,
+      9.2575
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "south": {
+     "uv": [
+      9.5038,
+      9.0,
+      10.4962,
+      9.2575
+     ],
+     "texture": "#fermentation_tank"
+    }
+   }
+  },
+  {
+   "from": [
+    5.03,
+    13.97,
+    5.03
+   ],
+   "to": [
+    10.97,
+    14.97,
+    10.97
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.2538,
+      9.0075,
+      13.9962,
+      9.2575
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "east": {
+     "uv": [
+      13.2538,
+      9.0075,
+      13.9962,
+      9.2575
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "down": {
+     "uv": [
+      2.7538,
+      5.0075,
+      3.4962,
+      6.4925
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "north": {
+     "uv": [
+      13.2538,
+      9.0075,
+      13.9962,
+      9.2575
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "south": {
+     "uv": [
+      13.2538,
+      9.0075,
+      13.9962,
+      9.2575
+     ],
+     "texture": "#fermentation_tank"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "#c:nuggets/iron",
+    "P": "minecraft:oak_planks"
+  },
+  "pattern": [
+    "NPN",
+    "P P",
+    "NPN"
+  ],
+  "result": {
+    "id": "nookcask:oak_cask",
+    "count": 1
+  }
+}

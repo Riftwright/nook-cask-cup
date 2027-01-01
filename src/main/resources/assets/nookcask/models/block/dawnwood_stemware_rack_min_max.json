@@ -1,0 +1,7 @@
+{
+  "parent": "nookcask:block/template_stemware_rack_min_max",
+  "textures": {
+    "planks": "nookworks:block/dawnwood_planks",
+    "particle": "nookworks:block/dawnwood_planks"
+  }
+}

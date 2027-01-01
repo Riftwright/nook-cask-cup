@@ -1,0 +1,91 @@
+package dev.nookcask.client;
+
+import org.joml.Vector4f;
+import org.jspecify.annotations.Nullable;
+
+import dev.nookcask.NookCask;
+import dev.nookcask.liquid.Liquid;
+import dev.nookcask.registry.DrinkLiquids;
+import net.minecraft.client.Camera;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.client.renderer.Lightmap;
+import net.minecraft.client.renderer.block.FluidModel;
+import net.minecraft.client.renderer.fog.FogData;
+import net.minecraft.client.renderer.fog.environment.FogEnvironment;
+import net.minecraft.client.resources.model.sprite.Material;
+import net.minecraft.core.BlockPos;
+import net.minecraft.resources.Identifier;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.client.event.RegisterFluidModelsEvent;
+import net.neoforged.neoforge.client.extensions.common.IClientFluidExtensions;
+import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
+import net.neoforged.neoforge.client.fluid.FluidTintSource;
+
+/**
+ * The add-on's liquids on the client, as Nookworks and Nook Technology draw theirs: each with its own still and flowing
+ * textures, untinted (tools/textures/gen_liquids.py), and what the camera sees inside one - its colour as fog, lit as the
+ * spot is, clear liquids seen further through than wine or coffee - with water's faint wobble on the screen.
+ */
+@EventBusSubscriber(modid = NookCask.MODID, value = Dist.CLIENT)
+public final class DrinkLiquidLooks {
+    private static final Identifier WOBBLE = Identifier.withDefaultNamespace("textures/misc/underwater.png");
+
+    private DrinkLiquidLooks() {}
+
+    @SubscribeEvent
+    static void models(RegisterFluidModelsEvent event) {
+        for (DrinkLiquids.Set set : DrinkLiquids.all()) {
+            String id = set.liquid().id();
+            event.register(set.source().get(), new FluidModel.Unbaked(new Material(NookCask.id("block/" + id + "_still")),
+                    new Material(NookCask.id("block/" + id + "_flow")), null, (FluidTintSource) null));
+        }
+    }
+
+    @SubscribeEvent
+    static void looks(RegisterClientExtensionsEvent event) {
+        for (DrinkLiquids.Set set : DrinkLiquids.all()) {
+            event.registerFluid(new Look(set.liquid().color(), seenThrough(set.liquid())), set.source().get());
+        }
+    }
+
+    /** How far the camera sees through it, in blocks: the clear spirits and white wine far, wine, coffee and cocoa near. */
+    private static float seenThrough(Liquid liquid) {
+        return switch (liquid) {
+            case VODKA, NEW_MAKE -> 16.0F;
+            case WHITE_WINE, GRAPE_JUICE, WHISKY, BEER, HOPPED_WORT, WASH, LOW_WINES -> 6.0F;
+            case BLACK_TEA, WORT -> 3.0F;
+            default -> 1.5F;
+        };
+    }
+
+    /** One liquid's look from inside: its fog colour, lit as the spot the camera is in, and where the fog closes. */
+    private record Look(int colour, float end) implements IClientFluidExtensions {
+        @Override
+        public Identifier getRenderOverlayTexture(Minecraft mc) {
+            return WOBBLE;
+        }
+
+        @Override
+        public void modifyFogColor(Camera camera, float partialTick, ClientLevel level, int renderDistance, float darkenWorldAmount,
+                Vector4f fluidFogColor) {
+            BlockPos pos = camera.blockPosition();
+            float light = Lightmap.getBrightness(level.dimensionType(), level.getMaxLocalRawBrightness(pos));
+            float lit = 0.2F + 0.8F * light;
+            fluidFogColor.set((this.colour >> 16 & 0xFF) / 255.0F * lit, (this.colour >> 8 & 0xFF) / 255.0F * lit,
+                    (this.colour & 0xFF) / 255.0F * lit, 1.0F);
+        }
+
+        @Override
+        public void modifyFogRender(Camera camera, @Nullable FogEnvironment environment, float renderDistance, float partialTick,
+                FogData fogData) {
+            float end = camera.entity().isSpectator() ? Math.max(this.end, renderDistance * 0.5F) : this.end;
+            fogData.environmentalStart = -0.5F;
+            fogData.environmentalEnd = end;
+            fogData.skyEnd = end;
+            fogData.cloudEnd = end;
+        }
+    }
+}

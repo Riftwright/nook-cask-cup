@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:stemware_rack",
+  "key": {
+    "S": "minecraft:bamboo_slab",
+    "N": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "SSS",
+    "NNN"
+  ],
+  "result": {
+    "id": "nookcask:bamboo_stemware_rack",
+    "count": 2
+  }
+}

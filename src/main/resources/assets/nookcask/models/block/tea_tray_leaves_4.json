@@ -1,0 +1,304 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "tea_leaves_4": "nookcask:block/tea_leaves_4",
+  "particle": "nookcask:block/tea_leaves_4"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    1,
+    2
+   ],
+   "to": [
+    14,
+    1.5,
+    14
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      2,
+      14.5,
+      14,
+      15.0
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "east": {
+     "uv": [
+      2,
+      14.5,
+      14,
+      15.0
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "up": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "north": {
+     "uv": [
+      2,
+      14.5,
+      14,
+      15.0
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "south": {
+     "uv": [
+      2,
+      14.5,
+      14,
+      15.0
+     ],
+     "texture": "#tea_leaves_4"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    1.5,
+    3
+   ],
+   "to": [
+    8,
+    1.875,
+    6
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3,
+      14.125,
+      6,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "east": {
+     "uv": [
+      10,
+      14.125,
+      13,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "up": {
+     "uv": [
+      3,
+      3,
+      8,
+      6
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "north": {
+     "uv": [
+      8,
+      14.125,
+      13,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "south": {
+     "uv": [
+      3,
+      14.125,
+      8,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    }
+   }
+  },
+  {
+   "from": [
+    9,
+    1.5,
+    4
+   ],
+   "to": [
+    13,
+    1.75,
+    8
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      4,
+      14.25,
+      8,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "east": {
+     "uv": [
+      8,
+      14.25,
+      12,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "up": {
+     "uv": [
+      9,
+      4,
+      13,
+      8
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "north": {
+     "uv": [
+      3,
+      14.25,
+      7,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "south": {
+     "uv": [
+      9,
+      14.25,
+      13,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    1.5,
+    8
+   ],
+   "to": [
+    7,
+    1.75,
+    13
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      8,
+      14.25,
+      13,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "east": {
+     "uv": [
+      3,
+      14.25,
+      8,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "up": {
+     "uv": [
+      3,
+      8,
+      7,
+      13
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "north": {
+     "uv": [
+      9,
+      14.25,
+      13,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "south": {
+     "uv": [
+      3,
+      14.25,
+      7,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    }
+   }
+  },
+  {
+   "from": [
+    8,
+    1.5,
+    9
+   ],
+   "to": [
+    12,
+    2.0,
+    12
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      9,
+      14.0,
+      12,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "east": {
+     "uv": [
+      4,
+      14.0,
+      7,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "up": {
+     "uv": [
+      8,
+      9,
+      12,
+      12
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "north": {
+     "uv": [
+      4,
+      14.0,
+      8,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    },
+    "south": {
+     "uv": [
+      8,
+      14.0,
+      12,
+      14.5
+     ],
+     "texture": "#tea_leaves_4"
+    }
+   }
+  }
+ ]
+}

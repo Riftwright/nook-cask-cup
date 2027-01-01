@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:wine_rack",
+  "key": {
+    "P": "minecraft:cherry_planks",
+    "L": "#c:rods/wooden"
+  },
+  "pattern": [
+    "PLP",
+    "LPL",
+    "PLP"
+  ],
+  "result": {
+    "id": "nookcask:cherry_wine_rack",
+    "count": 2
+  }
+}

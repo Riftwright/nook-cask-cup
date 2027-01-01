@@ -1,0 +1,9 @@
+{
+  "values": {
+    "#c:crops/barley": {
+      "result": "nookcask:malt",
+      "ticks": 100,
+      "water": 100
+    }
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "beer_tap": "nookcask:block/machine/beer_tap",
+    "particle": "nookcask:block/kit/dark"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        3.5,
+        10
+      ],
+      "to": [
+        9,
+        4.5,
+        12
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            4.0,
+            10.25,
+            5.0,
+            10.75
+          ],
+          "texture": "#beer_tap"
+        },
+        "east": {
+          "uv": [
+            4.0,
+            10.25,
+            5.0,
+            10.75
+          ],
+          "texture": "#beer_tap"
+        },
+        "down": {
+          "uv": [
+            15.0,
+            9.0,
+            16.0,
+            10.0
+          ],
+          "texture": "#beer_tap"
+        },
+        "up": {
+          "uv": [
+            2.0,
+            10.0,
+            3.0,
+            11.0
+          ],
+          "texture": "#beer_tap"
+        },
+        "north": {
+          "uv": [
+            4.0,
+            10.25,
+            5.0,
+            10.75
+          ],
+          "texture": "#beer_tap"
+        },
+        "south": {
+          "uv": [
+            4.0,
+            10.25,
+            5.0,
+            10.75
+          ],
+          "texture": "#beer_tap"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        4.5,
+        10.5
+      ],
+      "to": [
+        8.5,
+        9,
+        11.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            3.25,
+            4.0,
+            3.75,
+            6.25
+          ],
+          "texture": "#beer_tap"
+        },
+        "east": {
+          "uv": [
+            4.25,
+            4.0,
+            4.75,
+            6.25
+          ],
+          "texture": "#beer_tap"
+        },
+        "north": {
+          "uv": [
+            5.25,
+            4.0,
+            5.75,
+            6.25
+          ],
+          "texture": "#beer_tap"
+        },
+        "south": {
+          "uv": [
+            5.25,
+            4.0,
+            5.75,
+            6.25
+          ],
+          "texture": "#beer_tap"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        9,
+        9.5
+      ],
+      "to": [
+        9.5,
+        9.5,
+        12.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            4.25,
+            12.25,
+            5.75,
+            12.5
+          ],
+          "texture": "#beer_tap"
+        },
+        "east": {
+          "uv": [
+            6.25,
+            12.25,
+            7.75,
+            12.5
+          ],
+          "texture": "#beer_tap"
+        },
+        "down": {
+          "uv": [
+            8.25,
+            4.25,
+            9.75,
+            5.75
+          ],
+          "texture": "#beer_tap"
+        },
+        "north": {
+          "uv": [
+            4.25,
+            12.25,
+            5.75,
+            12.5
+          ],
+          "texture": "#beer_tap"
+        },
+        "south": {
+          "uv": [
+            4.25,
+            12.25,
+            5.75,
+            12.5
+          ],
+          "texture": "#beer_tap"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        9.5,
+        9.5
+      ],
+      "to": [
+        9.5,
+        13.5,
+        12.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            14.25,
+            0.25,
+            15.75,
+            2.25
+          ],
+          "texture": "#beer_tap",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            14.25,
+            0.25,
+            15.75,
+            2.25
+          ],
+          "texture": "#beer_tap",
+          "tintindex": 0
+        },
+        "north": {
+          "uv": [
+            14.25,
+            0.25,
+            15.75,
+            2.25
+          ],
+          "texture": "#beer_tap",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            14.25,
+            0.25,
+            15.75,
+            2.25
+          ],
+          "texture": "#beer_tap",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        13.5,
+        9.5
+      ],
+      "to": [
+        9.5,
+        14,
+        12.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            8.25,
+            12.0,
+            9.75,
+            12.25
+          ],
+          "texture": "#beer_tap"
+        },
+        "east": {
+          "uv": [
+            8.25,
+            12.0,
+            9.75,
+            12.25
+          ],
+          "texture": "#beer_tap"
+        },
+        "up": {
+          "uv": [
+            10.25,
+            4.25,
+            11.75,
+            5.75
+          ],
+          "texture": "#beer_tap"
+        },
+        "north": {
+          "uv": [
+            8.25,
+            12.0,
+            9.75,
+            12.25
+          ],
+          "texture": "#beer_tap"
+        },
+        "south": {
+          "uv": [
+            8.25,
+            12.0,
+            9.75,
+            12.25
+          ],
+          "texture": "#beer_tap"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        14,
+        10
+      ],
+      "to": [
+        9,
+        15,
+        12
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            15.0,
+            11.0,
+            16.0,
+            11.5
+          ],
+          "texture": "#beer_tap"
+        },
+        "east": {
+          "uv": [
+            15.0,
+            11.0,
+            16.0,
+            11.5
+          ],
+          "texture": "#beer_tap"
+        },
+        "up": {
+          "uv": [
+            5.0,
+            10.0,
+            6.0,
+            11.0
+          ],
+          "texture": "#beer_tap"
+        },
+        "north": {
+          "uv": [
+            15.0,
+            11.0,
+            16.0,
+            11.5
+          ],
+          "texture": "#beer_tap"
+        },
+        "south": {
+          "uv": [
+            15.0,
+            11.0,
+            16.0,
+            11.5
+          ],
+          "texture": "#beer_tap"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        15,
+        10.5
+      ],
+      "to": [
+        8.5,
+        15.5,
+        11.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            3.25,
+            13.25,
+            3.75,
+            13.5
+          ],
+          "texture": "#beer_tap"
+        },
+        "east": {
+          "uv": [
+            4.25,
+            13.25,
+            4.75,
+            13.5
+          ],
+          "texture": "#beer_tap"
+        },
+        "up": {
+          "uv": [
+            5.25,
+            10.25,
+            5.75,
+            10.75
+          ],
+          "texture": "#beer_tap"
+        },
+        "north": {
+          "uv": [
+            5.25,
+            13.25,
+            5.75,
+            13.5
+          ],
+          "texture": "#beer_tap"
+        },
+        "south": {
+          "uv": [
+            5.25,
+            13.25,
+            5.75,
+            13.5
+          ],
+          "texture": "#beer_tap"
+        }
+      }
+    }
+  ]
+}

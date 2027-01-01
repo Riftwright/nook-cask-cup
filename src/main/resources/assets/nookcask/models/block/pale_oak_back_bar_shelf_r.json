@@ -1,0 +1,9 @@
+{
+  "parent": "nookcask:block/template_back_bar_shelf_r",
+  "textures": {
+    "planks": "minecraft:block/pale_oak_planks",
+    "post": "minecraft:block/stripped_pale_oak_log",
+    "brass": "nookworks:block/trading_counter_brass",
+    "particle": "minecraft:block/pale_oak_planks"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:bar_counter",
+  "key": {
+    "S": "minecraft:oak_slab",
+    "P": "minecraft:oak_planks",
+    "N": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "SSS",
+    "PPP",
+    "PNP"
+  ],
+  "result": {
+    "id": "nookcask:oak_bar_counter",
+    "count": 3
+  }
+}

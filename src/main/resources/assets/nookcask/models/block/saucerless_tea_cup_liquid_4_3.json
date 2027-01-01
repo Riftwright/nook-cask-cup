@@ -1,0 +1,84 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "liquid": "nookcask:block/kit/drink",
+    "top": "nookcask:block/kit/drink_top",
+    "particle": "nookcask:block/kit/drink"
+  },
+  "elements": [
+    {
+      "from": [
+        10.5,
+        0.5,
+        10.5
+      ],
+      "to": [
+        13.5,
+        2.0,
+        13.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#liquid",
+          "tintindex": 4
+        },
+        "south": {
+          "texture": "#liquid",
+          "tintindex": 4
+        },
+        "east": {
+          "texture": "#liquid",
+          "tintindex": 4
+        },
+        "west": {
+          "texture": "#liquid",
+          "tintindex": 4
+        },
+        "down": {
+          "texture": "#liquid",
+          "tintindex": 4
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        2.0,
+        10.5
+      ],
+      "to": [
+        13.5,
+        2.25,
+        13.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#liquid",
+          "tintindex": 8
+        },
+        "south": {
+          "texture": "#liquid",
+          "tintindex": 8
+        },
+        "east": {
+          "texture": "#liquid",
+          "tintindex": 8
+        },
+        "west": {
+          "texture": "#liquid",
+          "tintindex": 8
+        },
+        "up": {
+          "texture": "#top",
+          "uv": [
+            0.0,
+            0.0,
+            3.0,
+            3.0
+          ],
+          "tintindex": 8
+        }
+      }
+    }
+  ]
+}

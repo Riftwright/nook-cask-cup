@@ -1,0 +1,68 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "fermentation_tank": "nookcask:block/machine/fermentation_tank",
+  "particle": "nookcask:block/kit/brass"
+ },
+ "elements": [
+  {
+   "from": [
+    6.53,
+    8.03,
+    0
+   ],
+   "to": [
+    9.47,
+    10.47,
+    2.28
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.0,
+      8.1325,
+      12.285,
+      8.7425
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "east": {
+     "uv": [
+      12.59,
+      8.1325,
+      12.875,
+      8.7425
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "down": {
+     "uv": [
+      15.3163,
+      6.68,
+      15.6837,
+      7.25
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "up": {
+     "uv": [
+      11.0663,
+      8.0,
+      11.4337,
+      8.57
+     ],
+     "texture": "#fermentation_tank"
+    },
+    "south": {
+     "uv": [
+      11.5663,
+      8.1325,
+      11.9337,
+      8.7425
+     ],
+     "texture": "#fermentation_tank"
+    }
+   }
+  }
+ ]
+}

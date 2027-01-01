@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#c:crops/barley",
+    "#c:crops/hops",
+    "#c:crops/grape",
+    "#c:crops/tea_leaves",
+    "#c:crops/coffee_cherries"
+  ]
+}

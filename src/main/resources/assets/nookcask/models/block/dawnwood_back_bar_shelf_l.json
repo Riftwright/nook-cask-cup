@@ -1,0 +1,9 @@
+{
+  "parent": "nookcask:block/template_back_bar_shelf_l",
+  "textures": {
+    "planks": "nookworks:block/dawnwood_planks",
+    "post": "nookworks:block/stripped_dawnwood_log",
+    "brass": "nookworks:block/trading_counter_brass",
+    "particle": "nookworks:block/dawnwood_planks"
+  }
+}

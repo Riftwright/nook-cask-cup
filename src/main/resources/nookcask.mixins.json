@@ -1,0 +1,33 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.nookcask.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "CampfireSmokeMixin",
+    "ConveyorBeltMixin",
+    "CopperPipeMixin",
+    "CopperTankMixin",
+    "ItemStackMixin",
+    "LoadingArmMixin",
+    "MerchantOfferAccessor",
+    "PlayerMixin",
+    "SmallThingsInvoker",
+    "SmallThingsSpotsMixin",
+    "SmallThingsStateInvoker",
+    "TablewareMixin",
+    "TablewareVesselsInvoker"
+  ],
+  "client": [
+    "FirstPersonHandsMixin",
+    "ItemInHandLayerMixin",
+    "ItemLayerAccessor",
+    "ItemLayersAccessor",
+    "SmallThingsHeadsMixin",
+    "UseDurationMixin",
+    "VillagerModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

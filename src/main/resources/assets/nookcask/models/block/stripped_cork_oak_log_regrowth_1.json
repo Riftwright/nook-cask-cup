@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "nookcask:block/stripped_cork_oak_log_top_1",
+    "side": "nookcask:block/stripped_cork_oak_log_1"
+  }
+}

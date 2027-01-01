@@ -1,0 +1,243 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "half": "lower",
+        "age": "0"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_cutting"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "age": "1"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_young"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_wires_lower"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_wires_upper"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "age": "2|3|4|5"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_trunk"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "age": "2"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_leaves_young_lower"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper",
+        "age": "2"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_leaves_young_upper"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "age": "3|4|5"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_leaves_lower"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper",
+        "age": "3|4|5"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_leaves_upper"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "age": "4"
+      },
+      "apply": [
+        {
+          "model": "nookcask:block/grapevine_bunches_green"
+        },
+        {
+          "model": "nookcask:block/grapevine_bunches_green_b"
+        },
+        {
+          "model": "nookcask:block/grapevine_bunches_green_c"
+        }
+      ]
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "age": "5"
+      },
+      "apply": [
+        {
+          "model": "nookcask:block/cabernet_sauvignon_bunches"
+        },
+        {
+          "model": "nookcask:block/cabernet_sauvignon_bunches_b"
+        },
+        {
+          "model": "nookcask:block/cabernet_sauvignon_bunches_c"
+        }
+      ]
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_wires_lower",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "nookcask:block/trellis_wires_upper",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "age": "2|3|4|5"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_trunk",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "age": "2"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_leaves_young_lower",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper",
+        "age": "2"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_leaves_young_upper",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "age": "3|4|5"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_leaves_lower",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper",
+        "age": "3|4|5"
+      },
+      "apply": {
+        "model": "nookcask:block/grapevine_leaves_upper",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "age": "4"
+      },
+      "apply": [
+        {
+          "model": "nookcask:block/grapevine_bunches_green",
+          "y": 90
+        },
+        {
+          "model": "nookcask:block/grapevine_bunches_green_b",
+          "y": 90
+        },
+        {
+          "model": "nookcask:block/grapevine_bunches_green_c",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "age": "5"
+      },
+      "apply": [
+        {
+          "model": "nookcask:block/cabernet_sauvignon_bunches",
+          "y": 90
+        },
+        {
+          "model": "nookcask:block/cabernet_sauvignon_bunches_b",
+          "y": 90
+        },
+        {
+          "model": "nookcask:block/cabernet_sauvignon_bunches_c",
+          "y": 90
+        }
+      ]
+    }
+  ]
+}

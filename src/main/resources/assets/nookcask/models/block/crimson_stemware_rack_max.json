@@ -1,0 +1,7 @@
+{
+  "parent": "nookcask:block/template_stemware_rack_max",
+  "textures": {
+    "planks": "minecraft:block/crimson_planks",
+    "particle": "minecraft:block/crimson_planks"
+  }
+}

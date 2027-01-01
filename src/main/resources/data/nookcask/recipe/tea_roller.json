@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "nookworks:available",
+      "items": [
+        "nookworks:thin_rope",
+        "nookworks:brass_ingot"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "R": "#c:rods/wooden",
+    "B": "#c:ingots/brass"
+  },
+  "pattern": [
+    "PRP",
+    "BBB",
+    "P P"
+  ],
+  "result": {
+    "id": "nookcask:tea_roller",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "nookcask:block/template_bar_counter_straight",
+  "textures": {
+    "planks": "minecraft:block/jungle_planks",
+    "top": "minecraft:block/stripped_jungle_log",
+    "front": "nookcask:block/bar/jungle_front",
+    "brass": "nookworks:block/trading_counter_brass",
+    "particle": "minecraft:block/jungle_planks"
+  }
+}

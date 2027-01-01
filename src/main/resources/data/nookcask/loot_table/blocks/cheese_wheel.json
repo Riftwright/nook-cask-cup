@@ -1,0 +1,218 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "nookcask:cheese_wheel",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "nookcask:cheese_wheel",
+                "state": {
+                  "slices": "4"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:copy_state",
+                "block": "nookcask:cheese_wheel",
+                "properties": [
+                  "age"
+                ],
+                "condition": {
+                  "type": "minecraft:inverted",
+                  "term": {
+                    "type": "minecraft:match_block",
+                    "blocks": "nookcask:cheese_wheel",
+                    "state": {
+                      "age": "0"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "nookcask:cheese",
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 1
+              },
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:inverted",
+                    "term": {
+                      "type": "minecraft:match_block",
+                      "blocks": "nookcask:cheese_wheel",
+                      "state": {
+                        "age": "3"
+                      }
+                    }
+                  },
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "nookcask:cheese_wheel",
+                    "state": {
+                      "slices": "1"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "nookcask:cheese",
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 2
+              },
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:inverted",
+                    "term": {
+                      "type": "minecraft:match_block",
+                      "blocks": "nookcask:cheese_wheel",
+                      "state": {
+                        "age": "3"
+                      }
+                    }
+                  },
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "nookcask:cheese_wheel",
+                    "state": {
+                      "slices": "2"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "nookcask:cheese",
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 3
+              },
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:inverted",
+                    "term": {
+                      "type": "minecraft:match_block",
+                      "blocks": "nookcask:cheese_wheel",
+                      "state": {
+                        "age": "3"
+                      }
+                    }
+                  },
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "nookcask:cheese_wheel",
+                    "state": {
+                      "slices": "3"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "nookcask:aged_cheese",
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 1
+              },
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "nookcask:cheese_wheel",
+                    "state": {
+                      "age": "3"
+                    }
+                  },
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "nookcask:cheese_wheel",
+                    "state": {
+                      "slices": "1"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "nookcask:aged_cheese",
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 2
+              },
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "nookcask:cheese_wheel",
+                    "state": {
+                      "age": "3"
+                    }
+                  },
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "nookcask:cheese_wheel",
+                    "state": {
+                      "slices": "2"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "nookcask:aged_cheese",
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 3
+              },
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "nookcask:cheese_wheel",
+                    "state": {
+                      "age": "3"
+                    }
+                  },
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "nookcask:cheese_wheel",
+                    "state": {
+                      "slices": "3"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ],
+  "random_sequence": "nookcask:blocks/cheese_wheel"
+}

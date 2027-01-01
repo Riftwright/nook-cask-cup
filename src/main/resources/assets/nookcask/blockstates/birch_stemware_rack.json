@@ -1,0 +1,32 @@
+{
+  "variants": {
+    "axis=z,cap_max=false,cap_min=false": {
+      "model": "nookcask:block/birch_stemware_rack"
+    },
+    "axis=x,cap_max=false,cap_min=false": {
+      "model": "nookcask:block/birch_stemware_rack",
+      "y": 90
+    },
+    "axis=z,cap_max=true,cap_min=false": {
+      "model": "nookcask:block/birch_stemware_rack_max"
+    },
+    "axis=x,cap_max=true,cap_min=false": {
+      "model": "nookcask:block/birch_stemware_rack_min",
+      "y": 90
+    },
+    "axis=z,cap_max=false,cap_min=true": {
+      "model": "nookcask:block/birch_stemware_rack_min"
+    },
+    "axis=x,cap_max=false,cap_min=true": {
+      "model": "nookcask:block/birch_stemware_rack_max",
+      "y": 90
+    },
+    "axis=z,cap_max=true,cap_min=true": {
+      "model": "nookcask:block/birch_stemware_rack_min_max"
+    },
+    "axis=x,cap_max=true,cap_min=true": {
+      "model": "nookcask:block/birch_stemware_rack_min_max",
+      "y": 90
+    }
+  }
+}

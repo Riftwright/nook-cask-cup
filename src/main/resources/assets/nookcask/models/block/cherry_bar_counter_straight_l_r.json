@@ -1,0 +1,10 @@
+{
+  "parent": "nookcask:block/template_bar_counter_straight_l_r",
+  "textures": {
+    "planks": "minecraft:block/cherry_planks",
+    "top": "minecraft:block/stripped_cherry_log",
+    "front": "nookcask:block/bar/cherry_front",
+    "brass": "nookworks:block/trading_counter_brass",
+    "particle": "minecraft:block/cherry_planks"
+  }
+}

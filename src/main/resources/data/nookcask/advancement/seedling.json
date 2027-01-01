@@ -1,0 +1,41 @@
+{
+  "parent": "nookcask:root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "nookcask:merlot_cutting",
+              "nookcask:cabernet_sauvignon_cutting",
+              "nookcask:chardonnay_cutting",
+              "nookcask:barley_seeds",
+              "nookcask:hop_rhizome",
+              "nookcask:tea_seeds",
+              "nookcask:coffee_seedling",
+              "nookcask:cork_oak_sapling"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "nookcask:merlot_cutting"
+    },
+    "title": {
+      "translate": "advancements.nookcask.seedling.title"
+    },
+    "description": {
+      "translate": "advancements.nookcask.seedling.description"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "nookworks:available",
+      "items": [
+        "nookworks:iron_pot"
+      ]
+    }
+  ],
+  "type": "nookworks:pot",
+  "ingredients": [
+    {
+      "ingredient": "minecraft:milk_bucket"
+    },
+    {
+      "ingredient": "#nookcask:white_grapes"
+    },
+    {
+      "ingredient": "#c:dusts/salt"
+    }
+  ],
+  "liquid": "water",
+  "amount": 250,
+  "time": 400,
+  "result": {
+    "id": "nookcask:curd",
+    "count": 1
+  },
+  "color": "#f2eddc"
+}

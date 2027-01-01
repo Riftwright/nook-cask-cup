@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:glass_bottle",
+    "minecraft:glass_bottle",
+    "#c:dyes/green"
+  ],
+  "result": {
+    "id": "nookcask:empty_wine_bottle",
+    "count": 3
+  }
+}

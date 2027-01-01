@@ -1,0 +1,56 @@
+{
+  "values": [
+    {
+      "id": "nookworks:cooked_rice",
+      "required": false
+    },
+    {
+      "id": "nookworks:fried_rice",
+      "required": false
+    },
+    {
+      "id": "nookworks:stir_fried_vegetables",
+      "required": false
+    },
+    {
+      "id": "nookworks:vegetable_soup",
+      "required": false
+    },
+    {
+      "id": "nookworks:cream_stew",
+      "required": false
+    },
+    {
+      "id": "nookworks:corn_potage",
+      "required": false
+    },
+    {
+      "id": "nookworks:udon",
+      "required": false
+    },
+    {
+      "id": "nookworks:plated_fried_rice",
+      "required": false
+    },
+    {
+      "id": "nookworks:plated_stir_fried_vegetables",
+      "required": false
+    },
+    {
+      "id": "minecraft:mushroom_stew",
+      "required": false
+    },
+    {
+      "id": "minecraft:beetroot_soup",
+      "required": false
+    },
+    {
+      "id": "minecraft:rabbit_stew",
+      "required": false
+    },
+    {
+      "id": "minecraft:suspicious_stew",
+      "required": false
+    }
+  ]
+}

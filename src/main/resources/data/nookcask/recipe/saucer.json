@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "minecraft:white_terracotta"
+  },
+  "pattern": [
+    "TT"
+  ],
+  "result": {
+    "id": "nookcask:saucer",
+    "count": 4
+  }
+}

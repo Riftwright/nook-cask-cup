@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "nookcask:trellis_post"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "nookcask:trellis_post",
+        "state": {
+          "half": "lower"
+        }
+      }
+    }
+  ],
+  "random_sequence": "nookcask:blocks/trellis_post"
+}

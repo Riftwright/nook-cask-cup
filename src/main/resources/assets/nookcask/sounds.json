@@ -1,0 +1,411 @@
+{
+  "block.basket_press.turn": {
+    "sounds": [
+      {
+        "name": "nookcask:block/basket_press_turn_1",
+        "volume": 0.96
+      },
+      {
+        "name": "nookcask:block/basket_press_turn_2",
+        "volume": 0.96
+      },
+      {
+        "name": "nookcask:block/basket_press_turn_3",
+        "volume": 0.96
+      },
+      {
+        "name": "nookcask:block/basket_press_turn_4",
+        "volume": 0.96
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.basket_press.turn"
+  },
+  "block.beer_tap.pour": {
+    "sounds": [
+      {
+        "name": "nookcask:block/beer_tap_pour_1",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.beer_tap.pour"
+  },
+  "block.beer_tap.pull": {
+    "sounds": [
+      {
+        "name": "nookworks:block/kitchen_tap_turn_1",
+        "volume": 0.6
+      },
+      {
+        "name": "nookworks:block/kitchen_tap_turn_2",
+        "volume": 0.6
+      },
+      {
+        "name": "nookworks:block/kitchen_tap_turn_3",
+        "volume": 0.6
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.beer_tap.pull"
+  },
+  "block.bottler.cap": {
+    "sounds": [
+      {
+        "name": "nookcask:block/bottler_cap_1",
+        "volume": 0.35
+      },
+      {
+        "name": "nookcask:block/bottler_cap_2",
+        "volume": 0.35
+      },
+      {
+        "name": "nookcask:block/bottler_cap_3",
+        "volume": 0.35
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.bottler.cap"
+  },
+  "block.bottler.cork": {
+    "sounds": [
+      {
+        "name": "nookcask:block/bottler_cork_1",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.bottler.cork"
+  },
+  "block.bottler.turn": {
+    "sounds": [
+      {
+        "name": "nookcask:block/bottler_turn_1",
+        "volume": 0.96
+      },
+      {
+        "name": "nookcask:block/bottler_turn_2",
+        "volume": 0.96
+      },
+      {
+        "name": "nookcask:block/bottler_turn_3",
+        "volume": 0.96
+      },
+      {
+        "name": "nookcask:block/bottler_turn_4",
+        "volume": 0.96
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.bottler.turn"
+  },
+  "block.cafe.pour": {
+    "sounds": [
+      {
+        "name": "nookcask:block/cafe_pour_1",
+        "volume": 0.35
+      },
+      {
+        "name": "nookcask:block/cafe_pour_2",
+        "volume": 0.35
+      },
+      {
+        "name": "nookcask:block/cafe_pour_3",
+        "volume": 0.35
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.cafe.pour"
+  },
+  "block.charcoal_filter.drip": {
+    "sounds": [
+      {
+        "name": "nookcask:block/charcoal_filter_drip_1",
+        "volume": 0.13
+      },
+      {
+        "name": "nookcask:block/charcoal_filter_drip_2",
+        "volume": 0.13
+      },
+      {
+        "name": "nookcask:block/charcoal_filter_drip_3",
+        "volume": 0.13
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.charcoal_filter.drip"
+  },
+  "block.cheese_wheel.cut": {
+    "sounds": [
+      {
+        "name": "nookcask:block/cheese_wheel_cut_1",
+        "volume": 0.36
+      },
+      {
+        "name": "nookcask:block/cheese_wheel_cut_2",
+        "volume": 0.28
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.cheese_wheel.cut"
+  },
+  "block.cocoa_pot.bubble": {
+    "sounds": [
+      {
+        "name": "nookcask:block/cocoa_pot_bubble_1",
+        "volume": 0.13
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.cocoa_pot.bubble"
+  },
+  "block.coffee_machine.brew": {
+    "sounds": [
+      {
+        "name": "nookcask:block/coffee_machine_brew_1",
+        "volume": 0.5
+      },
+      {
+        "name": "nookcask:block/coffee_machine_brew_2",
+        "volume": 0.5
+      },
+      {
+        "name": "nookcask:block/coffee_machine_brew_3",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.coffee_machine.brew"
+  },
+  "block.coffee_machine.button": {
+    "sounds": [
+      {
+        "name": "nookcask:block/coffee_machine_button_1",
+        "volume": 0.48
+      },
+      {
+        "name": "nookcask:block/coffee_machine_button_2",
+        "volume": 0.48
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.coffee_machine.button"
+  },
+  "block.coffee_roaster.turn": {
+    "sounds": [
+      {
+        "name": "nookcask:block/coffee_roaster_turn_1",
+        "volume": 0.2
+      },
+      {
+        "name": "nookcask:block/coffee_roaster_turn_2",
+        "volume": 0.2
+      },
+      {
+        "name": "nookcask:block/coffee_roaster_turn_3",
+        "volume": 0.2
+      },
+      {
+        "name": "nookcask:block/coffee_roaster_turn_4",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.coffee_roaster.turn"
+  },
+  "block.crop.pick": {
+    "sounds": [
+      {
+        "name": "nookcask:block/crop_pick_1",
+        "volume": 0.35
+      },
+      {
+        "name": "nookcask:block/crop_pick_2",
+        "volume": 0.35
+      },
+      {
+        "name": "nookcask:block/crop_pick_3",
+        "volume": 0.35
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.crop.pick"
+  },
+  "block.crusher_destemmer.turn": {
+    "sounds": [
+      {
+        "name": "nookcask:block/crusher_destemmer_turn_1",
+        "volume": 0.64
+      },
+      {
+        "name": "nookcask:block/crusher_destemmer_turn_2",
+        "volume": 0.64
+      },
+      {
+        "name": "nookcask:block/crusher_destemmer_turn_3",
+        "volume": 0.64
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.crusher_destemmer.turn"
+  },
+  "block.fermentation_tank.bubble": {
+    "sounds": [
+      {
+        "name": "nookcask:block/fermentation_tank_bubble_1",
+        "volume": 0.14
+      },
+      {
+        "name": "nookcask:block/fermentation_tank_bubble_2",
+        "volume": 0.14
+      },
+      {
+        "name": "nookcask:block/fermentation_tank_bubble_3",
+        "volume": 0.14
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.fermentation_tank.bubble"
+  },
+  "block.malt_kiln.burn": {
+    "sounds": [
+      {
+        "name": "nookcask:block/malt_kiln_burn_1",
+        "volume": 0.18
+      },
+      {
+        "name": "nookcask:block/malt_kiln_burn_2",
+        "volume": 0.22
+      },
+      {
+        "name": "nookcask:block/malt_kiln_burn_3",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.malt_kiln.burn"
+  },
+  "block.pot_still.run": {
+    "sounds": [
+      {
+        "name": "nookcask:block/pot_still_run_1",
+        "volume": 0.12
+      },
+      {
+        "name": "nookcask:block/pot_still_run_2",
+        "volume": 0.15
+      },
+      {
+        "name": "nookcask:block/pot_still_run_3",
+        "volume": 0.1
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.pot_still.run"
+  },
+  "block.samovar.boil": {
+    "sounds": [
+      {
+        "name": "nookcask:block/samovar_boil_1",
+        "volume": 0.17
+      },
+      {
+        "name": "nookcask:block/samovar_boil_2",
+        "volume": 0.15
+      },
+      {
+        "name": "nookcask:block/samovar_boil_3",
+        "volume": 0.15
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.samovar.boil"
+  },
+  "block.tea_roller.turn": {
+    "sounds": [
+      {
+        "name": "nookcask:block/tea_roller_turn_1",
+        "volume": 0.28
+      },
+      {
+        "name": "nookcask:block/tea_roller_turn_2",
+        "volume": 0.28
+      },
+      {
+        "name": "nookcask:block/tea_roller_turn_3",
+        "volume": 0.28
+      },
+      {
+        "name": "nookcask:block/tea_roller_turn_4",
+        "volume": 0.28
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.tea_roller.turn"
+  },
+  "block.trellis_wire.tie": {
+    "sounds": [
+      {
+        "name": "nookcask:block/trellis_wire_tie_1",
+        "volume": 0.63
+      },
+      {
+        "name": "nookcask:block/trellis_wire_tie_2",
+        "volume": 0.63
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.trellis_wire.tie"
+  },
+  "block.wine_rack.slide": {
+    "sounds": [
+      {
+        "name": "nookcask:block/wine_rack_slide_1",
+        "volume": 0.3
+      },
+      {
+        "name": "nookcask:block/wine_rack_slide_2",
+        "volume": 0.3
+      }
+    ],
+    "subtitle": "subtitles.nookcask.block.wine_rack.slide"
+  },
+  "item.bottle.pour": {
+    "sounds": [
+      {
+        "name": "nookcask:item/bottle_pour_1",
+        "volume": 0.22
+      },
+      {
+        "name": "nookcask:item/bottle_pour_2",
+        "volume": 0.22
+      },
+      {
+        "name": "nookcask:item/bottle_pour_3",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.nookcask.item.bottle.pour"
+  },
+  "item.cup.clink": {
+    "sounds": [
+      {
+        "name": "nookworks:block/plate_clink_1",
+        "volume": 1.0
+      },
+      {
+        "name": "nookworks:block/plate_clink_2",
+        "volume": 1.0
+      },
+      {
+        "name": "nookworks:block/plate_clink_3",
+        "volume": 1.0
+      },
+      {
+        "name": "nookworks:block/plate_clink_4",
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.nookcask.item.cup.clink"
+  },
+  "item.glass.clink": {
+    "sounds": [
+      {
+        "name": "nookworks:block/placed_bottles_clink_1",
+        "volume": 1.0
+      },
+      {
+        "name": "nookworks:block/placed_bottles_clink_2",
+        "volume": 1.0
+      },
+      {
+        "name": "nookworks:block/placed_bottles_clink_3",
+        "volume": 1.0
+      },
+      {
+        "name": "nookworks:block/placed_bottles_clink_4",
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.nookcask.item.glass.clink"
+  }
+}

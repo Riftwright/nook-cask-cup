@@ -1,0 +1,10 @@
+{
+  "parent": "nookcask:block/template_bar_counter_outer_left",
+  "textures": {
+    "planks": "nookworks:block/dawnwood_planks",
+    "top": "nookworks:block/stripped_dawnwood_log",
+    "front": "nookcask:block/bar/dawnwood_front",
+    "brass": "nookworks:block/trading_counter_brass",
+    "particle": "nookworks:block/dawnwood_planks"
+  }
+}

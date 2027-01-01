@@ -1,0 +1,7 @@
+{
+  "parent": "nookcask:block/template_stemware_rack",
+  "textures": {
+    "planks": "minecraft:block/oak_planks",
+    "particle": "minecraft:block/oak_planks"
+  }
+}

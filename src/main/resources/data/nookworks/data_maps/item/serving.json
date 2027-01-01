@@ -1,0 +1,12 @@
+{
+  "values": {
+    "nookcask:cheese": {
+      "plate": 2,
+      "height": 3.0
+    },
+    "nookcask:aged_cheese": {
+      "plate": 2,
+      "height": 3.0
+    }
+  }
+}

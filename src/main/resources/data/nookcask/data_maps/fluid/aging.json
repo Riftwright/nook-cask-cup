@@ -1,0 +1,10 @@
+{
+  "values": {
+    "nookcask:new_make": {
+      "result": "nookcask:whisky",
+      "in": 2000,
+      "out": 1750,
+      "ticks": 72000
+    }
+  }
+}

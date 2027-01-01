@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "nookworks:available",
+      "items": [
+        "nookworks:dawnwood_planks"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nookcask:stemware_rack",
+  "key": {
+    "S": "nookworks:dawnwood_slab",
+    "N": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "SSS",
+    "NNN"
+  ],
+  "result": {
+    "id": "nookcask:dawnwood_stemware_rack",
+    "count": 2
+  }
+}

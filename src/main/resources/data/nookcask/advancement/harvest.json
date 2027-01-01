@@ -1,0 +1,40 @@
+{
+  "parent": "nookcask:seedling",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "nookcask:merlot_grapes",
+              "nookcask:cabernet_sauvignon_grapes",
+              "nookcask:chardonnay_grapes",
+              "nookcask:barley",
+              "nookcask:hops",
+              "nookcask:tea_leaves",
+              "nookcask:coffee_cherries"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "nookcask:cabernet_sauvignon_grapes"
+    },
+    "title": {
+      "translate": "advancements.nookcask.harvest.title"
+    },
+    "description": {
+      "translate": "advancements.nookcask.harvest.description"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

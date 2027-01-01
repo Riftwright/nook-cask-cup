@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "age=0,slices=1": {
+      "model": "nookcask:block/cheese_wheel_0_slices1"
+    },
+    "age=0,slices=2": {
+      "model": "nookcask:block/cheese_wheel_0_slices2"
+    },
+    "age=0,slices=3": {
+      "model": "nookcask:block/cheese_wheel_0_slices3"
+    },
+    "age=0,slices=4": {
+      "model": "nookcask:block/cheese_wheel_0"
+    },
+    "age=1,slices=1": {
+      "model": "nookcask:block/cheese_wheel_1_slices1"
+    },
+    "age=1,slices=2": {
+      "model": "nookcask:block/cheese_wheel_1_slices2"
+    },
+    "age=1,slices=3": {
+      "model": "nookcask:block/cheese_wheel_1_slices3"
+    },
+    "age=1,slices=4": {
+      "model": "nookcask:block/cheese_wheel_1"
+    },
+    "age=2,slices=1": {
+      "model": "nookcask:block/cheese_wheel_2_slices1"
+    },
+    "age=2,slices=2": {
+      "model": "nookcask:block/cheese_wheel_2_slices2"
+    },
+    "age=2,slices=3": {
+      "model": "nookcask:block/cheese_wheel_2_slices3"
+    },
+    "age=2,slices=4": {
+      "model": "nookcask:block/cheese_wheel_2"
+    },
+    "age=3,slices=1": {
+      "model": "nookcask:block/cheese_wheel_3_slices1"
+    },
+    "age=3,slices=2": {
+      "model": "nookcask:block/cheese_wheel_3_slices2"
+    },
+    "age=3,slices=3": {
+      "model": "nookcask:block/cheese_wheel_3_slices3"
+    },
+    "age=3,slices=4": {
+      "model": "nookcask:block/cheese_wheel_3"
+    }
+  }
+}

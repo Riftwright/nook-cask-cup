@@ -1,0 +1,34 @@
+{
+  "values": {
+    "nookcask:red_wine": {
+      "bottle": "nookcask:empty_wine_bottle",
+      "closure": "nookcask:cork",
+      "result": "nookcask:bottled_red_wine",
+      "amount": 750
+    },
+    "nookcask:white_wine": {
+      "bottle": "nookcask:empty_wine_bottle",
+      "closure": "nookcask:cork",
+      "result": "nookcask:bottled_white_wine",
+      "amount": 750
+    },
+    "nookcask:beer": {
+      "bottle": "nookcask:empty_beer_bottle",
+      "closure": "nookcask:crown_cap",
+      "result": "nookcask:bottled_beer",
+      "amount": 250
+    },
+    "nookcask:whisky": {
+      "bottle": "nookcask:empty_spirits_bottle",
+      "closure": "nookcask:cork",
+      "result": "nookcask:bottled_whisky",
+      "amount": 750
+    },
+    "nookcask:vodka": {
+      "bottle": "nookcask:empty_spirits_bottle",
+      "closure": "nookcask:cork",
+      "result": "nookcask:bottled_vodka",
+      "amount": 750
+    }
+  }
+}
